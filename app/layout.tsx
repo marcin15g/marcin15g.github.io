@@ -12,7 +12,7 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 const title = `${profile.name} — ${profile.role}`;
 const description =
-  "Senior Software Engineer and full-stack developer: React, Angular, Node.js, AWS and AI-driven engineering. Experience, projects and contact.";
+  "Senior Software Engineer and full-stack developer building agentic AI platforms on AWS — React, Node.js, TypeScript, Bedrock AgentCore and Codex SDK. Experience, projects and contact.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.siteUrl),
