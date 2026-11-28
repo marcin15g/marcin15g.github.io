@@ -42,8 +42,8 @@ export const profile = {
     linkedin: "https://www.linkedin.com/in/marcin-grzebyk-28949b1a1",
   },
   about: [
-    "I'm a full-stack developer who started out in ad tech — aligning ads on publisher sites and writing the tracking scripts behind them — and grew into building and maintaining complex web applications. Today I'm a Senior Software Engineer at GFT Technologies, delivering frontend features for a global vehicle brand's financial-services platform.",
-    "Lately I'm most excited about AI-driven engineering: I designed and delivered an agentic platform that turns Jira tickets into vulnerability fixes, PR reviews and small code changes. I like owning work end to end — from requirements with stakeholders, through API contracts, to the UI.",
+    "I'm a full-stack developer who started out in ad tech — aligning ads on publisher sites and writing the tracking scripts behind them — and grew into building and maintaining complex web applications. Today I'm a Senior Software Engineer at GFT Technologies, building full-stack features for a global vehicle brand's financial-services platform.",
+    "Lately I'm most excited about AI-driven engineering: I designed and delivered an agentic platform that takes work from chat, the CLI, Jira, Azure DevOps, GitHub PR mentions or a schedule and turns it into vulnerability fixes, PR reviews and small code changes. I like owning work end to end — from requirements with stakeholders, through API contracts, to the UI.",
     "Away from the keyboard you'll find me looking after my terrariums, riding motorcycles, or gaming.",
   ],
   startedYear: 2018,
@@ -56,12 +56,14 @@ export const experience: Role[] = [
     start: "2023-10",
     end: null,
     points: [
-      "Delivering frontend features for a global vehicle brand's financial-services digitalization program — financing, credit, insurance and warranty products across markets on every continent.",
+      "Delivering full-stack features for a global vehicle brand's financial-services digitalization program — financing, credit, insurance and warranty products across markets on every continent.",
       "Building reusable, configurable UI components for multi-market, multi-brand customer journeys and designing REST API contracts with backend teams.",
-      "Designed the architecture for and delivered an agentic platform (OpenAI Codex) that automates vulnerability fixes, PR reviews and small code changes from Jira tickets, running on AWS.",
+      "Designed the architecture for and delivered an agentic platform — 11 services on AWS, running the Codex SDK on Amazon Bedrock AgentCore with Azure OpenAI models — that automates vulnerability fixes, PR reviews and small code changes.",
+      "Built backend services across the platform: a user-defined scheduler with DST-safe cron, optimistic locking and auto-disable on failure, plus team-scoped access that decides which repositories an agent can reach.",
+      "Led iterative design reviews, shipped features behind flags with a staged deploy order, and ran a code-level adoption audit across all services that became a prioritised fix plan.",
       "Working directly with client project managers and stakeholders on requirements, estimation and solution design.",
     ],
-    tech: ["React", "Node.js", "TypeScript", "AWS", "OpenAI Codex"],
+    tech: ["React", "Node.js", "TypeScript", "AWS", "DynamoDB", "SQS", "EventBridge", "Codex SDK", "Bedrock AgentCore", "Azure OpenAI"],
   },
   {
     title: "Experienced Software Engineer",
@@ -126,14 +128,14 @@ export const projects: Project[] = [
     name: "Agentic engineering platform",
     context: "GFT Technologies · current role",
     summary:
-      "An AI agent platform that picks up Jira tickets and ships the change.",
+      "An AI agent platform that takes work from chat, the CLI, Jira, Azure DevOps, GitHub PR mentions or a schedule and ships the change.",
     points: [
-      "Designed the architecture and delivered the platform on OpenAI Codex.",
-      "Automates vulnerability fixes, pull request reviews and small code changes.",
-      "Triggered straight from Jira, running on AWS infrastructure.",
-      "Added scheduled, recurring agent runs on DynamoDB and EventBridge, with auto-disable on repeated failures and CloudWatch metrics.",
-      "Built self-service team access with Cognito sign-in and role-based permissions across services.",
+      "Designed the architecture and delivered 11 services on AWS, running the Codex SDK on Amazon Bedrock AgentCore with Azure OpenAI models.",
+      "Automates vulnerability fixes, pull request reviews and small code changes, with agent behaviour driven by a 15-skill library.",
       "Six trigger channels — web chat, CLI, Jira, Azure DevOps, GitHub PR mentions and cron schedules.",
+      "Added scheduled, recurring agent runs on DynamoDB and EventBridge, with optimistic locking, auto-disable on repeated failures and CloudWatch metrics.",
+      "Built self-service team access with Cognito sign-in and role-based permissions across services, and closed an internal-route exposure in the API gateway layer.",
+      "Ran a code-level adoption audit across all services and turned it into a prioritised fix plan.",
     ],
     tags: ["OpenAI Codex", "Bedrock AgentCore", "Azure OpenAI", "AI agents", "AWS", "Serverless", "DynamoDB", "SQS", "Jira"],
   },
@@ -177,19 +179,27 @@ export const projects: Project[] = [
 export const skills: SkillGroup[] = [
   {
     name: "Frontend",
-    items: ["TypeScript", "JavaScript", "React", "Next.js", "Angular", "NgRx / Redux", "HTML & CSS", "React Testing Library", "Ink (CLI/TUI)"],
+    items: ["TypeScript", "JavaScript", "React", "Next.js", "Angular", "NgRx / Redux", "HTML & CSS", "Ink (CLI/TUI)"],
   },
   {
     name: "Backend",
-    items: ["Node.js", "Express", "NestJS", "Python", "REST API design", "OpenAPI / contract-first APIs", "Event-driven architecture", "Webhooks", "GitHub Apps / GitHub API", "Redis", "Server-Sent Events", "SQL", "Jest", "AWS Cognito", "OAuth 2.0 / PKCE", "Role-based access control"],
+    items: ["Node.js", "Express", "NestJS", "Python", "REST API design", "OpenAPI / contract-first APIs", "Event-driven architecture", "Webhooks", "GitHub Apps / GitHub API", "Redis", "Server-Sent Events", "SQL"],
   },
   {
     name: "Cloud & delivery",
-    items: ["AWS", "Serverless (AWS Lambda)", "DynamoDB", "SQS", "EventBridge", "CloudWatch", "Secrets Manager / SSM", "k6 load testing", "GitHub Actions", "Jenkins", "Concourse", "Git", "Jira & Bitbucket", "WebdriverIO", "Cucumber"],
+    items: ["AWS", "Serverless (AWS Lambda)", "DynamoDB data modelling", "SQS", "EventBridge", "CloudWatch & EMF metrics", "Secrets Manager / SSM", "GitHub Actions", "Jenkins", "Concourse", "Git"],
   },
   {
     name: "AI engineering",
     items: ["Claude Code", "Codex CLI", "Codex SDK", "Amazon Bedrock AgentCore", "Azure OpenAI", "Agentic automation", "AI agent orchestration", "Agent skills & prompt engineering", "LLM usage & cost tracking", "AI-driven development"],
+  },
+  {
+    name: "Testing",
+    items: ["Jest", "React Testing Library", "WebdriverIO", "Cucumber", "k6 load testing"],
+  },
+  {
+    name: "Security, architecture & process",
+    items: ["AWS Cognito", "OAuth 2.0 / PKCE", "Role-based access control", "Architecture & design reviews (ADRs)", "Feature flags & staged rollouts", "Requirements & estimation", "Jira & Bitbucket"],
   },
 ];
 
