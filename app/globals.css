@@ -6,7 +6,7 @@
   --border-strong: rgb(255 255 255 / 0.16);
   --text: #ececee;
   --muted: #a3a3ab;
-  --faint: #6f6f78;
+  --faint: #85858e;
   --accent: #ff9900;
   --accent-soft: rgb(255 153 0 / 0.12);
   --radius: 16px;
@@ -154,17 +154,27 @@ a {
   color: var(--accent);
 }
 
-/* Small screens: keep about / projects / contact. */
+/* Small screens: every section stays reachable; the links scroll sideways,
+   with a fade on the right edge hinting there is more. */
 @media (max-width: 640px) {
-  .site-header nav li:nth-child(2),
-  .site-header nav li:nth-child(4) {
+  .site-header nav {
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+  }
+  .site-header nav::-webkit-scrollbar {
     display: none;
   }
-}
-
-@media (max-width: 340px) {
-  .site-header nav li:first-child {
-    display: none;
+  .site-header ul {
+    gap: 18px;
+    padding-right: 28px;
+  }
+  .site-header nav a {
+    display: block;
+    padding: 10px 0;
+    white-space: nowrap;
   }
 }
 
@@ -760,5 +770,125 @@ a {
   }
   .scroll-cue span {
     animation: none;
+  }
+}
+
+/* ---------- print ---------- */
+
+@media print {
+  :root {
+    --bg: #fff;
+    --surface: #fff;
+    --surface-strong: #fff;
+    --border: #ccc;
+    --border-strong: #999;
+    --text: #111;
+    --muted: #333;
+    --faint: #555;
+    --accent: #b35c00;
+    --accent-soft: transparent;
+  }
+
+  body {
+    background: #fff;
+    font-size: 10.5pt;
+    line-height: 1.5;
+  }
+
+  .particles,
+  .skip-link,
+  .site-header,
+  .hero-links,
+  .scroll-cue,
+  .button .icon {
+    display: none;
+  }
+
+  .reveal-ready .reveal,
+  .reveal-ready .reveal:not(.in-view) {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .hero {
+    min-height: 0;
+    padding: 0 0 12pt;
+  }
+
+  .hero-title {
+    font-size: 28pt;
+  }
+
+  .section {
+    max-width: none;
+    padding: 16pt 0 0;
+  }
+
+  .contact {
+    padding-bottom: 0;
+  }
+
+  .card {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: #fff;
+    box-shadow: none;
+  }
+
+  .timeline-item,
+  .project,
+  .skill-group,
+  .edu {
+    break-inside: avoid;
+  }
+
+  .section-heading {
+    break-after: avoid;
+  }
+
+  /* Flex rather than grid, so the card can split across pages instead of
+     jumping whole to the next one. */
+  .about {
+    display: flex;
+    align-items: flex-start;
+    gap: 18pt;
+  }
+
+  .about-photo {
+    order: 0;
+    flex-shrink: 0;
+  }
+
+  .about-photo img {
+    width: 110px;
+    box-shadow: none;
+  }
+
+  .facts {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .site-footer {
+    padding: 12pt 0 0;
+  }
+
+  .contact-card {
+    background: #fff;
+  }
+
+  .button,
+  .button.primary {
+    background: none;
+    border: 0;
+    padding: 0;
+    color: var(--text);
+    font-weight: 400;
+  }
+
+  /* Show where external links go on paper. */
+  .button::after,
+  .project-link::after {
+    content: " (" attr(href) ")";
   }
 }
