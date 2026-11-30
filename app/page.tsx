@@ -59,6 +59,9 @@ export default function Home() {
                 <a href={`#${item.id}`}>{item.label}</a>
               </li>
             ))}
+            <li>
+              <a href="/news/">news</a>
+            </li>
           </ul>
         </nav>
       </header>

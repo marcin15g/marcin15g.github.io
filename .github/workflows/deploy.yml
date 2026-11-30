@@ -24,6 +24,7 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      - run: npm run validate:news
       - run: npm run build
       - if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
@@ -46,3 +47,52 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Pull requests from the scheduled news agent merge themselves once the build
+  # (which validates every news file) has passed — but only when the PR does
+  # nothing except add new content/news/YYYY-MM-DD.json files.
+  automerge-news:
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.base.ref == 'master' &&
+      !github.event.pull_request.draft &&
+      startsWith(github.head_ref, 'claude/')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      PR: ${{ github.event.pull_request.number }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - name: Check the PR only adds news files
+        id: scope
+        run: |
+          files=$(gh api "repos/$REPO/pulls/$PR/files?per_page=100" \
+            --jq '.[] | "\(.status) \(.filename)"')
+          echo "$files"
+          count=$(printf '%s\n' "$files" | grep -c . || true)
+          bad=$(printf '%s\n' "$files" | grep -vE '^added content/news/[0-9]{4}-[0-9]{2}-[0-9]{2}\.json$' || true)
+          if [ "$count" -gt 0 ] && [ "$count" -lt 100 ] && [ -z "$bad" ]; then
+            echo "news=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Not a news-only PR; leaving it for manual review."
+          fi
+
+      - name: Merge
+        if: steps.scope.outputs.news == 'true'
+        run: |
+          gh api -X PUT "repos/$REPO/pulls/$PR/merge" \
+            -f merge_method=squash -f sha="$HEAD_SHA"
+
+      # A merge made with GITHUB_TOKEN doesn't trigger the push workflow,
+      # so start the deploy explicitly.
+      - name: Deploy
+        if: steps.scope.outputs.news == 'true'
+        run: |
+          gh api -X POST "repos/$REPO/actions/workflows/deploy.yml/dispatches" -f ref=master
