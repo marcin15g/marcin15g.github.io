@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T07:00:00Z",
+  "overview": "Safety and control lead the day: OpenAI argues for capability caps on superintelligence, while Anthropic opens its Mythos model to vetted US public sector cyber defenders. On the open side, Ai2, IBM and NVIDIA shipped small hybrid models, document-conversion VLMs and a failure-analysis toolkit.",
+  "items": [
+    {
+      "title": "OpenAI: People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "source": "OpenAI",
+      "publishedAt": "2026-11-30",
+      "summary": "Sam Altman and Greg Brockman propose shared industry standards that cap how far AI may surpass human capability, with limits that loosen only after labs demonstrate adequate safeguards at each threshold. They say they would rather never build superintelligence than build it in a way that cedes human control, citing OpenAI's September pause on training its most capable models.",
+      "tags": ["policy", "safety"]
+    },
+    {
+      "title": "Claude Mythos 5.2 available to verified US public sector cyber defenders in AWS GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "source": "Anthropic",
+      "publishedAt": "2026-11-30",
+      "summary": "Vetted US public sector security teams can now use Claude Mythos 5.2, Opus 5.5 and Sonnet 5.5 for vulnerability discovery and remediation via Amazon Bedrock in AWS GovCloud. Mythos access is gated by Anthropic's Cyber Verification Program; the post notes that triaging and approving fixes, not finding bugs, is becoming the bottleneck.",
+      "tags": ["models", "safety", "industry"]
+    },
+    {
+      "title": "Ai2 introduces Olmicro: small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face blog (Ai2)",
+      "publishedAt": "2026-11-30",
+      "summary": "Ai2 released five fully open base models from 275M to 2.7B parameters, with training data, code and 1,707 intermediate checkpoints. They mix 80% Gated DeltaNet recurrent layers with 20% full attention, drop positional encodings and handle 64K context; the 2.7B model roughly matches SmolLM3 3B on less than half the training tokens.",
+      "tags": ["models", "open-source", "research"]
+    },
+    {
+      "title": "IBM releases Granite Docling V2 compact vision-language models for document conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face blog (IBM)",
+      "publishedAt": "2026-11-30",
+      "summary": "Two Apache 2.0 models, about 2B and 500M parameters, convert documents end to end into DocLang, a format that keeps element types, positions and reading order and exports to Markdown, HTML or JSON. The smaller model processes around 18 pages per second on one GPU, useful for RAG ingestion pipelines; both run on Transformers, vLLM and MLX-VLM.",
+      "tags": ["models", "open-source", "tools"]
+    },
+    {
+      "title": "NVIDIA AutoFA: an open toolkit for explaining why models fail",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face blog (NVIDIA)",
+      "publishedAt": "2026-11-30",
+      "summary": "AutoFA classifies model failures against a taxonomy and also discovers new failure patterns with reusable Python detectors, aiming to tell teams which fix to apply rather than just reporting error rates. In NVIDIA's evaluation it surfaced 31 useful failure modes versus one for a single-pass coding-agent baseline.",
+      "tags": ["tools", "open-source", "research"]
+    },
+    {
+      "title": "Simon Willison on Lenny's Podcast: Coding is solved, now what do we do?",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "source": "Simon Willison's Weblog",
+      "publishedAt": "2026-11-29",
+      "summary": "Willison reflects on a year of widespread coding-agent adoption, arguing that engineers remain essential for deciding what to build, weighing trade-offs and owning performance and security, while hand-writing code is the skill that is fading.",
+      "tags": ["agents", "tools"]
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Simon Willison's Weblog",
+      "publishedAt": "2026-11-28",
+      "summary": "Willison argues that late-2026 frontier LLMs produce strong 2D and 3D visuals as code such as SVG, which can be edited element by element unlike bitmaps from image models. He recommends the approach for diagrams, UI components and game assets, leaving image models for photorealism.",
+      "tags": ["models", "tools"]
+    }
+  ]
+}
