@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T07:00:00Z",
+  "overview": "Open weights dominate the day: Amazon ships its first open-weight model, a 1.1T-parameter MoE aimed at coding agents, while Ai2 and Google DeepMind release open research and science models. OpenAI deepens its AWS tie-up at re:Invent, and IBM shows how much an agent harness alone can move benchmark scores.",
+  "items": [
+    {
+      "title": "Amazon releases Ergo, its first open-weight model, built for coding and agentic work",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "source": "Hugging Face (Amazon FMR)",
+      "publishedAt": "2026-12-01",
+      "summary": "Amazon Frontier Model Research published Ergo, a mixture-of-experts model with 1.1T total and 55B active parameters, a 1M-token context and up to 128K output tokens. It is text-only, always reasons, and targets long-running software engineering and agent tasks. Weights ship in MXFP4, MXFP8 and BF16 under a free Amazon licence that allows commercial use and fine-tuning, subject to an acceptable use policy.",
+      "tags": ["models", "open-source", "agents"]
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent with cyber models on Bedrock",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-01",
+      "summary": "Eligible AWS customers can now use GPT-6 Cyber, Sol and Luna through Daybreak on Amazon Bedrock, with GPT-6.2 Cyber coming soon and up to 25 million dollars in AWS credits on offer. AWS Continuum will plug into Daybreak to check which code vulnerabilities are actually exploitable, with findings flowing into Codex, and the two companies will jointly staff forward deployed engineers inside customers' AWS environments.",
+      "tags": ["industry", "models", "safety"]
+    },
+    {
+      "title": "Ai2 releases DR Tulu 2, an open 4B deep research agent trained in simulated search environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Ai2 on Hugging Face",
+      "publishedAt": "2026-12-01",
+      "summary": "DR Tulu 2 is a 4B model trained with reinforcement learning against locally served document collections via a new framework, DR-Anything, rather than paid live web search. Ai2 reports state of the art among open deep research agents on 9 of 10 benchmarks, within a point of a model about 100 times larger, and no sim-to-real gap at a tiny fraction of the search cost. Weights, environments and training code are released.",
+      "tags": ["agents", "open-source", "research"]
+    },
+    {
+      "title": "IBM: harness configuration lifted CUGA's multihop success from 19% to 52.8% without changing the model",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "IBM Research on Hugging Face",
+      "publishedAt": "2026-12-01",
+      "summary": "Running its open-source CUGA agent on GPT-OSS-120B against the VAKRA enterprise benchmark, IBM found that harness changes alone closed much of the gap to stronger models. Practical lessons: shortlist large tool catalogs before selection, inspect each tool result before the next dependent call instead of pre-scripting chains, and build final answers only from data the model actually saw, with strict formats and retries.",
+      "tags": ["agents", "tools", "research"]
+    },
+    {
+      "title": "Google DeepMind releases CellGemma, an open model that predicts how cells respond to treatments",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-01",
+      "summary": "CellGemma predicts how human cells react to drugs, immune signalling proteins and genetic changes. It is built on the Gemma 4 E4B architecture, trained on more than 564 million cell states, and small enough to run on a single workstation GPU. Weights are on Hugging Face under Apache 2.0.",
+      "tags": ["models", "open-source", "research"]
+    },
+    {
+      "title": "Google Antigravity gets agentic dataset curation and citation checking for scientific literature",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-01",
+      "summary": "New Scientific Literature customizations for Antigravity include a Dataset Curator that extracts data from papers and figures with per-point provenance, a Citation Checker that verifies references and whether they support the claims attributed to them, and a Paper Finder for open-access sources. It is a concrete example of agents built around verifiable sourcing to counter hallucinated references.",
+      "tags": ["agents", "tools", "research"]
+    },
+    {
+      "title": "Hugging Face: State of Open Source, Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face",
+      "publishedAt": "2026-11-30",
+      "summary": "Hugging Face estimates open models trail the proprietary frontier by roughly two to five months on some benchmarks at far lower cost, with Chinese labs behind most of the most-liked models. Science remains a weak spot, with the best open model at 13% on Terminal-Bench-Science versus 63% for the top proprietary one. Agent-tagged clients created about one in seven new repositories in September.",
+      "tags": ["open-source", "industry"]
+    }
+  ]
+}
