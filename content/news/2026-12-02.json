@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T19:05:00Z",
+  "overview": "Voice and web agents lead the day. Google shipped Gemini 4 Live with much lower latency, Ai2 released MolmoWeb 2 as a fully open browsing agent, and a new multilingual benchmark shows voice agents losing a lot of accuracy outside English. Mistral had a busy stretch with a distortion-free watermark, day-zero hosting of GLM-5.4 and new speech and embedding models.",
+  "items": [
+    {
+      "title": "Ai2 releases MolmoWeb 2, open visual web agents trained with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Ai2 on Hugging Face",
+      "publishedAt": "2026-12-02",
+      "summary": "MolmoWeb 2 is a family of 4B to 27B browsing agents built on Qwen3.5. RL raised the 27B model from 64.8% to 75.3% on Online-Mind2Web, and Ai2 reports 46.0% on the Odysseys long-task benchmark. Weights, the 34k-trajectory training set, the data pipeline, training code and the eval harness are all public, which makes it a solid baseline for anyone building browser agents.",
+      "tags": ["agents", "open-source", "research"]
+    },
+    {
+      "title": "Google launches Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "source": "Google",
+      "publishedAt": "2026-12-02",
+      "summary": "Gemini 4 Live cuts time to first audio by more than 3x to about 0.39 seconds, adds adjustable thinking levels and scores 79.6% on Tau Voice v2, up from 65.1%. Live Translate covers 70+ languages with faster start times. Both are in preview through the Gemini Live API and AI Studio, and the Live model can now speak up on its own when a camera or screen feed changes.",
+      "tags": ["models", "agents"]
+    },
+    {
+      "title": "EVA-Bench goes multilingual: voice agents lose about 17 accuracy points outside English",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "ServiceNow AI on Hugging Face",
+      "publishedAt": "2026-12-02",
+      "summary": "ServiceNow extended its enterprise voice-agent benchmark to 213 scenarios in nine languages. All six systems tested scored lower than in English, by 17 points on accuracy and 11 on experience on average, with the biggest drops in Japanese and Korean. No system passed more than 12% of scenarios on accuracy in all nine languages, and English rankings did not carry over.",
+      "tags": ["research", "agents"]
+    },
+    {
+      "title": "OpenAI rolls out dots, its proactive ChatGPT assistants, to more users",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-02",
+      "summary": "Dots are long-running ChatGPT assistants that take on ongoing tasks and act before being asked. They are now available worldwide on Plus, Pro and Business plans, including the EEA, UK and Switzerland. New features include login and checkout through ChatGPT Wallet with user approval, access from Slack, phone calls and CarPlay, and an Activity View for ongoing work. It is a large consumer test of always-on agents.",
+      "tags": ["agents", "industry"]
+    },
+    {
+      "title": "Mistral introduces Keyrings, a distortion-free LLM watermark that works with speculative decoding",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "source": "Mistral AI",
+      "publishedAt": "2026-12-02",
+      "summary": "Keyrings watermarks text at sampling time with keyed Gumbel-max noise, so each token still follows the model's own distribution, and repeated prompts still produce varied outputs. Its companion detector, TextOrca, computes a p-value in closed form. Mistral reports 91 to 95% detection at a 0.1% false-positive rate on 256-token outputs, a near-unchanged speculative-decoding acceptance rate, and guarantees checked in Lean 4.",
+      "tags": ["safety", "research", "policy"]
+    },
+    {
+      "title": "Z.ai's GLM-5.4 launches on Mistral Cloud with a looped transformer and 1M context",
+      "url": "https://mistral.ai/news/glm-5-4/",
+      "source": "Mistral AI",
+      "publishedAt": "2026-12-02",
+      "summary": "GLM-5.4 is Z.ai's new flagship model for coding and agentic work and the first built on its Loop Transformer architecture, which runs 28 GLM-5 layers twice to reason more deeply without adding parameters. Mistral hosts it from day one on EU endpoints with function calling, structured output, a 1M-token context window and context caching, at 1.4 dollars per million input tokens and 4.4 dollars per million output tokens.",
+      "tags": ["models", "industry"]
+    },
+    {
+      "title": "Voxtral Transcribe 3 technical deep dive: 53 languages and a semantic end-of-turn detector",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "source": "Mistral AI",
+      "publishedAt": "2026-12-01",
+      "summary": "Mistral explains how it built its offline and realtime speech models. The Small model averages 4.0% WER on FLEURS, against 14.9% for Whisper large-v3. Realtime streaming delay can be set from 80 to 2400 ms. A semantic VAD head uses text and acoustic context to avoid cutting speakers off early, which matters for anyone building voice agents.",
+      "tags": ["models", "research", "agents"]
+    },
+    {
+      "title": "Mistral releases Clipstral, an Apache 2.0 embedding model for images, video and multilingual text",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source": "Mistral AI",
+      "publishedAt": "2026-11-30",
+      "summary": "Mistral Multimodal Embed, nicknamed Clipstral, is a 1.24B-parameter model that places images, video clips and text in one 1024-dimension embedding space. Mistral reports the best image and video retrieval among open models up to 4B parameters. It runs on a single H100 or H200, which makes self-hosted multimodal RAG and search practical.",
+      "tags": ["models", "open-source"]
+    },
+    {
+      "title": "Astral's ty type checker reaches 1.0, already the default at OpenAI",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-01",
+      "summary": "Astral now recommends its Rust-based Python type checker for production use. OpenAI runs it across many millions of lines of Python and reported a median 24x speedup and 73% less peak memory after switching. Fast type checking also gives coding agents a quick, cheap feedback loop.",
+      "tags": ["tools", "open-source"]
+    }
+  ]
+}
