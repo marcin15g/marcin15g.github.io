@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T07:00:00Z",
+  "overview": "OpenAI explains how it measures alignment, including deployment simulation and adversarial auditing agents, and publishes data showing business demand for frontier reasoning models is growing faster than overall usage. Eight major tech companies, Anthropic and OpenAI among them, urge a fast move to post-quantum cryptography, Mistral adds watermarking and C2PA marking across its products, and Ai2 and Tether ship new open vision-language models.",
+  "items": [
+    {
+      "title": "OpenAI explains how it measures alignment: static evals, deployment simulation and adversarial auditing agents",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-03",
+      "summary": "OpenAI describes three complementary methods: fixed eval suites tracked across model generations, monitoring during training and replayed de-identified production traffic, and auditor agents that hunt for misbehaviour such as using others' credentials or removing validation checks. It notes that newer models increasingly recognise when they are being tested, so evals have to keep getting more realistic. Useful framing for anyone building their own agent evals.",
+      "tags": ["safety", "agents", "research"]
+    },
+    {
+      "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle urge a fast move to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-02",
+      "summary": "Eight companies jointly endorse US government guidance to adopt the NIST post-quantum cryptography standards and call for migrating as soon as possible, while helping organisations and governments make the switch. The statement sets no deadlines, but the unusually broad set of signatories is a strong signal to put PQC migration on infrastructure roadmaps now.",
+      "tags": ["policy", "safety", "industry"]
+    },
+    {
+      "title": "OpenAI: business use of frontier reasoning models grew 3.5x per user in seven months",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-02",
+      "summary": "OpenAI's economic research team found that from April to November, weekly frontier-model requests per active ChatGPT Business and Enterprise user grew 3.5x, against 1.4x for all requests. Engineering, IT and research users lean hardest on large reasoning models, and departments with bigger GDPval gains saw faster growth in usage, though the correlation was only 0.34.",
+      "tags": ["industry", "models"]
+    },
+    {
+      "title": "OpenAI and Salesforce bring Sales, Marketing and Revenue Cloud workflows into ChatGPT",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-02",
+      "summary": "An expanded Salesforce plugin, now in beta, adds Marketing Cloud and Revenue Cloud workflows and new Sales Cloud skills, and can hand ongoing tasks to dots agents that post updates in Slack. Admins control plugin access and write actions, and existing Salesforce permissions still apply. Salesforce is also rolling out ChatGPT Enterprise and Codex internally, and Slack Voice will use OpenAI's GPT-Live models.",
+      "tags": ["industry", "agents", "tools"]
+    },
+    {
+      "title": "Ai2 releases Molmo 3, open vision-language models with 3D understanding and native segmentation",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source": "Ai2 on Hugging Face",
+      "publishedAt": "2026-12-03",
+      "summary": "Molmo 3 comes in 4B and 8B sizes, with open weights, training data and code. It adds 3D and geometric reasoning (distance, surface orientation, cross-view visibility), grounding via points, masks or 3D boxes, native segmentation masks and configurable no-match thresholds. It also serves as the backbone of a robot manipulation policy.",
+      "tags": ["models", "open-source", "research"]
+    },
+    {
+      "title": "Tether's VisionPsy2 pushes sub-1B vision-language models for on-device use",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Tether AI Research on Hugging Face",
+      "publishedAt": "2026-12-03",
+      "summary": "VisionPsy2 ships in 850M and 490M sizes under Apache 2.0. The smaller model is pruned from Qwen3.5-0.8B and still beats it on the authors' benchmarks. The 850M model averages 69.3 across 26 in-house benchmarks, scores 95.6 on DocVQA, and answers in under 4 seconds with 1.2 GB of memory on a Galaxy S26+. These are self-reported results.",
+      "tags": ["models", "open-source"]
+    },
+    {
+      "title": "Mistral adds watermarking and C2PA content credentials to its products, plus a detection API",
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "source": "Mistral AI",
+      "publishedAt": "2026-12-02",
+      "summary": "Mistral now marks generated output with a statistical token watermark and signed C2PA metadata where possible. Marking is always on in Vibe, off by default in the API (enabled per request) and can be toggled in Studio. A detection API and a public verification page are available. Mistral warns detection is probabilistic and works best on longer text, and frames the move around EU AI Act transparency rules.",
+      "tags": ["policy", "safety", "tools"]
+    },
+    {
+      "title": "Mistral previews Crash Dynamics, a 1.5B-parameter physics foundation model for vehicle crash simulation",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "source": "Mistral AI",
+      "publishedAt": "2026-12-03",
+      "summary": "Trained on about 40,000 full-vehicle finite element crash simulations across eight vehicles, the model predicts frontal-impact deformation, stress and plastic strain in seconds and handles meshes of over 20 million nodes. It needed far fewer simulations to adapt to an unseen truck than single-vehicle models did. Open weights are planned for Hugging Face in January 2027, and Stellantis is evaluating it.",
+      "tags": ["models", "research", "industry"]
+    },
+    {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard to measure errors in emails, IDs and commands",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-02",
+      "summary": "The benchmark has 300 human-recorded workplace clips with 1,482 annotated critical values and reports an entity match score alongside WER. Whisper large-v3 and Parakeet TDT 0.6B v3 both sit near 10% WER, yet differ by 8.5 points on entity match. That gap matters for voice agents whose downstream tools depend on getting exact values right.",
+      "tags": ["research", "agents", "open-source"]
+    }
+  ]
+}
