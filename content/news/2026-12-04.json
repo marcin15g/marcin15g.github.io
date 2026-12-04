@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T07:00:00Z",
+  "overview": "A quieter day for the big labs, with Qwen 4 the headline: an Apache 2.0 multimodal MoE with 1M context and day-0 support across the inference stack. Research on agents shows computer use and embodied agents still struggle to act on what they see, and new robot and architecture work keeps pushing capable models onto smaller hardware.",
+  "items": [
+    {
+      "title": "Qwen 4 arrives: Qwen4-35B-A3B, an Apache 2.0 multimodal MoE with 1M-token context",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-04",
+      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, a natively multimodal mixture-of-experts model with about 3.8B active parameters per token, text, image and video input, a 1M-token context and adjustable reasoning effort. It mixes Gated DeltaNet and sparse attention layers, ships in BF16, FP8 and GGUF with an MTP drafter, and has day-0 support in transformers, llama.cpp, vLLM, SGLang and MLX, making it an easy local or self-hosted agent backbone.",
+      "tags": ["models", "open-source"]
+    },
+    {
+      "title": "Grounded Policy Learning lifts a 9B computer use agent from 37.6% to 48.0% on OSWorld-Verified",
+      "url": "https://huggingface.co/papers/2612.04357",
+      "source": "Hugging Face Papers",
+      "publishedAt": "2026-12-03",
+      "summary": "The authors argue computer use agents trained by imitation often predict the next action from the instruction and history without reading the screen. GPL trains on counterfactual pairs of correct and subtly wrong screen states built from just 1K existing trajectories, with no extra environment interaction. It raised Qwen3.5-9B from 37.6% to 48.0% and UI-Venus-2-9B from 63.6% to 68.3%, while plain fine-tuning on the same data hurt the latter.",
+      "tags": ["research", "agents"]
+    },
+    {
+      "title": "PuzzleMixEscape: frontier models solve puzzles as text but escape only 9.1% of hard 3D rooms",
+      "url": "https://huggingface.co/papers/2612.00725",
+      "source": "Hugging Face Papers",
+      "publishedAt": "2026-12-02",
+      "summary": "A new benchmark of 94 human-validated 3D escape rooms tests exploration, spatial reasoning and long-horizon planning for multimodal agents. Humans escape every level, while the best models reach only 9.1% on the hardest tier, and puzzles solved 97.9% of the time as text drop to 54.3% when embedded in a room. Failed runs often find the clue but fail to act on it, and a memory design that curates what the agent sees modestly improves results.",
+      "tags": ["research", "agents"]
+    },
+    {
+      "title": "Recurloop Transformer loops weights across depth and tokens for up to 2.39x FLOP efficiency",
+      "url": "https://huggingface.co/papers/2612.03907",
+      "source": "Hugging Face Papers",
+      "publishedAt": "2026-12-03",
+      "summary": "Recurloop reuses shared transformer weights both vertically within a token and horizontally by feeding each token's final state to the next. From 113M to 1.3B parameters it beats standard and looped baselines at matched compute, and the 1.3B model tops Qwen3.5-2B-Base on a ten-task mean, with large gains on state tracking and code execution. The authors say they are releasing the models, pretraining data and code.",
+      "tags": ["research", "open-source"]
+    },
+    {
+      "title": "Multiverse Computing releases Ash, a compressed robot model that runs on a Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-04",
+      "summary": "Ash compresses Physical Intelligence's open pi0.5 vision-language-action model to about 1.5B parameters, roughly 58% smaller, in a generalist and a tabletop specialist variant. The authors report higher scores than the original on their own simulated benchmarks, about half the peak memory and latency, and edge deployment where the original did not fit. Weights are free for commercial use below 20 million USD annual revenue.",
+      "tags": ["models", "hardware"]
+    }
+  ]
+}
