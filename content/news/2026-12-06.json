@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T07:00:00Z",
+  "overview": "Anthropic pushes back on pretraining loss as a way to pace frontier AI and argues for combining several capability metrics. On the agent side, MiniMax details the RL infrastructure behind its 3T-parameter M4, Gemini's API now lets agents change instructions and tools mid-session without losing the prompt cache, and Salesforce releases an open speech model that can call tools.",
+  "items": [
+    {
+      "title": "Anthropic: pretraining loss is a weak way to pace the frontier, use several capability metrics instead",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-04",
+      "summary": "Replying to an OpenAI proposal to pace frontier development by pretraining loss, Jared Kaplan publishes Anthropic's own loss curve and argues loss misses most RL-driven gains and can be gamed. Claude 3.5 to 3.7 Sonnet had nearly identical loss but rising capability scores. Anthropic suggests a mix of metrics: overall capability, ability to evade monitors, and how much AI speeds up AI research. It also notes most 2026 Claude models used under 1e26 FLOPs.",
+      "tags": ["safety", "policy", "research"]
+    },
+    {
+      "title": "MiniMax Forge V2.0: the agentic RL system behind its 3T-parameter MiniMax M4",
+      "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+      "source": "MiniMax on Hugging Face",
+      "publishedAt": "2026-12-04",
+      "summary": "MiniMax describes how it runs agentic RL at 3T parameters with 1M-token context on about 10,000 accelerators. Predicting how long tool calls will take raises rollout throughput by 51% over a fixed prefill/decode split, and persistent megakernels cut long-tail inference time by about 60%. A separate framework, AFlow, handles agent harnesses and sandboxes behind an OpenAI- and Anthropic-compatible gateway. A useful look at what agent RL infrastructure needs at scale.",
+      "tags": ["agents", "research", "open-source"]
+    },
+    {
+      "title": "Gemini API can now change system instructions and tools mid-conversation without losing the prompt cache",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google",
+      "publishedAt": "2026-12-03",
+      "summary": "A public preview in the Interactions API for all Gemini 4 models: a system_input step can add rules, or add and remove function tools, partway through a session while earlier turns stay cached. Google warns that this steers the model but does not enforce access, so backends should still authorize every tool call and keep untrusted content out of system_input.",
+      "tags": ["tools", "agents"]
+    },
+    {
+      "title": "Salesforce releases SOV-Omni-1-Mini, an Apache 2.0 speech model that reasons and calls tools",
+      "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+      "source": "Salesforce on Hugging Face",
+      "publishedAt": "2026-12-03",
+      "summary": "A 31B model that pairs a speech encoder with a Gemma 4 31B backbone, so one model handles speech understanding, reasoning and tool calls instead of a pipeline of separate steps. Salesforce says it is the top open-weight model on VoiceBench (90.6) and on tau-Voice 2.0, where it resolves 44.9% of customer support scenarios. That is a practical base for voice agents that update records or complete tasks.",
+      "tags": ["models", "open-source", "agents"]
+    },
+    {
+      "title": "PaddleOCR-VL-1.8: a 0.9B document parser scoring 97.44 on OmniDocBench v1.6",
+      "url": "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+      "source": "PaddlePaddle on Hugging Face",
+      "publishedAt": "2026-12-04",
+      "summary": "The update adds a new layout and reading-order model, more training data for rare scripts and faster serving. Baidu's PaddlePaddle team reports 4.34 pages per second on one A100 and 91.02 on the 17-language MDPBench. It is a cheap option for the document ingestion step of RAG and agent pipelines.",
+      "tags": ["models", "open-source", "tools"]
+    },
+    {
+      "title": "Simon Willison previews Datasette Agent, an AI assistant for exploring SQLite data",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-05",
+      "summary": "A video for day 4 of the Datasette advent calendar shows the agent answering questions about a database and adding notes to Datasette Charts that explain gaps in the data. A preview instance is live, with GitHub sign-in to limit abuse. It is a good example of an agent built into an existing data tool instead of a separate chat app.",
+      "tags": ["tools", "agents", "open-source"]
+    },
+    {
+      "title": "EviPilot trains a vision-language agent in a persistent Python workspace and transfers it to embodied tasks",
+      "url": "https://huggingface.co/papers/2612.05163",
+      "source": "Hugging Face Papers",
+      "publishedAt": "2026-12-04",
+      "summary": "The authors give a VLM a persistent Python workspace where it can combine tools, compute over their outputs and reuse intermediate results. They train it with supervised fine-tuning and then RL with verifiable rewards. The resulting policy has the best average score on 12 visual benchmarks and transfers to VIGIL and EmbodiedBench without simulator rollouts during post-training, another sign that code-as-action harnesses carry over across tasks.",
+      "tags": ["research", "agents"]
+    }
+  ]
+}
