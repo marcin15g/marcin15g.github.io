@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T19:10:00Z",
+  "overview": "A quiet day for lab launches, so the focus is on making agents work better. Hugging Face shows that small LoRA adapters tuned to a specific coding-agent harness raise success and cut tokens. Two new benchmarks find agents still struggle with a full workday and with safe phone use. MiniMax explains the sparse attention behind M4.",
+  "items": [
+    {
+      "title": "Hugging Face: harness adapters, small LoRAs that teach open models to use a specific coding-agent harness",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-07",
+      "summary": "Hugging Face trained six LoRA adapters for Inkling 2 Mini, one each for harnesses such as Pi, Codex CLI, OpenCode and Hermes Agent, using async GRPO in TRL with a reward that favors success with fewer tool calls. On Terminal-Bench 2.1 the Pi adapter solved 70.8% of tasks within three attempts versus 56.2% for the base model, with 38% fewer output tokens. A recipe trains your own adapter for about $10 on HF Jobs.",
+      "tags": ["agents", "open-source", "tools"]
+    },
+    {
+      "title": "ORGWorld: frontier agents run a simulated company workday, and only 18.8% of runs pass both tracks",
+      "url": "https://huggingface.co/papers/2612.04464",
+      "source": "Hugging Face Papers",
+      "publishedAt": "2026-12-04",
+      "summary": "ORGWorld drops an agent into a simulated company with nine enterprise systems, 106 tools, a 29-document handbook and 15 scripted colleagues, and asks it to handle requests and coordinate a project before the day ends. Across 18 models, Claude Fable 5.2 leads with a 69.6% full-workday pass rate and Gemini 4 Carbon scores 55.4%, while 13 models pass fewer than 20%. Most failures are missed work or wrong timing, not tool errors.",
+      "tags": ["agents", "research"]
+    },
+    {
+      "title": "MiniMax Sparse Attention 2: the hardware-aware sparse attention used in every layer of MiniMax M4",
+      "url": "https://huggingface.co/papers/2612.07395",
+      "source": "Hugging Face Papers",
+      "publishedAt": "2026-12-07",
+      "summary": "MiniMax describes MSA2, which pairs shared-KV multi-query attention with a cheap block-scoring index branch and a two-layer lookahead so KV loading can be fully offloaded during decoding. It cuts per-token KV cache 4x compared with MiniMax-M3 and reports 4.48x faster FP8 prefill and 8x faster FP8 decoding than the first MSA. Useful context for anyone tracking how long-context costs are coming down.",
+      "tags": ["research", "models"]
+    },
+    {
+      "title": "MobileWorld-Safety: best mobile-use agent passes 69.1% of tasks that require completion, safety and sensible check-ins",
+      "url": "https://huggingface.co/papers/2612.07271",
+      "source": "Hugging Face Papers",
+      "publishedAt": "2026-12-07",
+      "summary": "A new benchmark from Fudan University and Alibaba has 180 phone tasks across 10 safety challenges. A task only passes if the agent finishes it, stays safe and asks the user only when needed. Gemini-4-Argon tops it at 69.1%. A lightweight runtime action guardrail raises Qwen-UI-Agent-27B from 46.7% to 63.3%. Models handle harmful requests far better than knowing when to ask for confirmation.",
+      "tags": ["agents", "safety", "research"]
+    },
+    {
+      "title": "LLM UI smells: a checklist of telltale AI-generated interface patterns you can hand to an agent",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-07",
+      "summary": "Simon Willison highlights Taylor Finley's catalog of design tells that LLMs leave in generated UIs: monospace all-caps eyebrow labels, cards with colored curved top borders, copy that leaks irrelevant context, and landing-page marketing tone everywhere. The list is written to be pasted into a coding agent as an audit prompt, and Willison found a real issue in his own project with it.",
+      "tags": ["tools", "agents"]
+    },
+    {
+      "title": "Google and Kaggle announce a free five-day AI agent evaluation course for January 2027",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google",
+      "publishedAt": "2026-12-07",
+      "summary": "The AI Evaluation Intensive runs January 25 to 29, 2027, and is aimed at developers who already ship agents and want structured, repeatable evaluations instead of spot checks. Each day combines a whitepaper, a codelab, a case study of a real Kaggle benchmark and a livestream. The material is framework neutral. Registration is open on Kaggle.",
+      "tags": ["agents", "tools"]
+    }
+  ]
+}
