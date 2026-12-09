@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T07:00:00Z",
+  "overview": "Security dominates again: Anthropic now bars using Claude to advance attacks on widely used cryptography, and OpenAI details how it used Codex to coordinate a fix for an Exchange and SharePoint flaw. On the agent side there is a new memory-retrieval benchmark built from coding-agent transcripts, IBM's event-driven CUGA agents, and two papers on models improving their own infrastructure and research code.",
+  "items": [
+    {
+      "title": "Anthropic bans using Claude to advance attacks on widely used cryptography and expands cyber safeguards",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-08",
+      "summary": "Anthropic's Usage Policy now prohibits using Claude to develop new or improved methods for breaking widely used cryptography or solving the math problems it relies on. Expanded classifiers are live on Opus 5.5, Fable 5.2 and Mythos 5.2 for all customers, including the Cyber Verification Program, and are expected to touch under 0.006% of Opus sessions. Adding encryption to apps or finding bugs in crypto code is not affected; false positives can be reported with /feedback in Claude Code.",
+      "tags": ["policy", "safety", "models"]
+    },
+    {
+      "title": "OpenAI describes coordinating a response to NemesIIS, an Exchange and SharePoint flaw, with Codex-built stopgap protections",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-08",
+      "summary": "With Searchlight Cyber, OpenAI analysed NemesIIS, a chain of logic flaws in code shared by Microsoft Exchange and SharePoint that allowed unauthenticated code execution on the tested Exchange server. It reported to Microsoft, notified CISA, and used Codex to build and test temporary protections while a patch was prepared. OpenAI also says it has widened access to its Daybreak security models for vetted researchers, vendors and open source maintainers.",
+      "tags": ["safety", "industry", "tools"]
+    },
+    {
+      "title": "recall-eval: a benchmark for whether agent memory tools can find answers in real coding-agent transcripts",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-09",
+      "summary": "recall-eval has 676 questions across six sets in English, Chinese and Portuguese, built from coding-agent sessions that are mostly tool calls and results rather than chat. Plain BM25 misses the answer in its top 30 messages for 19-33% of coding-agent questions, so reranking cannot save those cases. The authors' own tool, funes, reaches 82-92% found@8, though they note it was tuned on this data. Useful if you are choosing or building a memory layer for agents.",
+      "tags": ["agents", "research", "tools"]
+    },
+    {
+      "title": "IBM's CUGA agent framework adds Events and Channels so agents can wake on schedules or webhooks and reply in chat apps",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "IBM Research (Hugging Face blog)",
+      "publishedAt": "2026-12-09",
+      "summary": "CUGA, IBM's open-source generalist agent framework, gains Events, which trigger agents on schedules, webhooks, changes in other systems or tool checks, and Channels, which let one agent respond in Slack, Discord, Telegram or WhatsApp. A GitHub Watcher demo uses both to post repository reports. It installs with pip install cuga.",
+      "tags": ["agents", "tools", "open-source"]
+    },
+    {
+      "title": "Ai2 releases SPECTER3 embedding models for scientific and patent search, 270M to 4B parameters",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Ai2 (Hugging Face blog)",
+      "publishedAt": "2026-12-08",
+      "summary": "SPECTER3 is a family of four embedding models plus the SPECTER-Bench datasets and evaluation code. SPECTER3-base averages 0.828 nDCG@10 across 54 test sets versus 0.721 for SPECTER2, and SPECTER3-large hits 83.8% Recall@100, the best of the models tested. A strong option for retrieval over papers and patents in RAG pipelines.",
+      "tags": ["models", "open-source", "research"]
+    },
+    {
+      "title": "Armil: a model optimizes its own serving stack across 11 verified versions for a 10x throughput gain",
+      "url": "https://huggingface.co/papers/2612.11567",
+      "source": "Hugging Face Papers",
+      "publishedAt": "2026-12-08",
+      "summary": "Armil lets a model change the serving and training infrastructure it runs on, with every promoted change checked by an independent verifier. On an eight-GPU stack, DeepSeek V4.1 Flash raised its own throughput 10.17x across 11 versions while keeping 1M-token context. In training, replay-based gating let a faulty kernel through that raised validation loss about 9%, while independent operator verification caught it, a concrete argument for separate verifiers in self-improving loops.",
+      "tags": ["research", "agents", "safety"]
+    },
+    {
+      "title": "RSI-Exam 1.0: 80 expert-built research tasks where the best agent scores 48.7 out of 100",
+      "url": "https://huggingface.co/papers/2612.12838",
+      "source": "Hugging Face Papers",
+      "publishedAt": "2026-12-09",
+      "summary": "Agents get up to 12 hours to improve a working method on tasks built with more than 130 domain experts, and a separate verifier scores the final submission once on hidden inputs, with the starter at 0 and a reference solution at 60. Of 19 model and harness systems, the top one averages 48.7. Every system scores 8-20% lower on hidden inputs than on visible ones, a reminder to hold out evaluation data from agents.",
+      "tags": ["research", "agents"]
+    },
+    {
+      "title": "ZGCM-1.5-27B: a fully open study of what benchmark-driven post-training gains and costs",
+      "url": "https://huggingface.co/papers/2612.09708",
+      "source": "Hugging Face Papers",
+      "publishedAt": "2026-12-08",
+      "summary": "Built on Qwen3.8-27B, ZGCM-1.5-27B beats much larger open models on in-distribution benchmarks and stays competitive with GLM-5.2 on held-out tasks. The authors release weights, data, environments and infrastructure code, and report that higher scores can come with longer reasoning, redundant tool calls and runs that hit the context limit before finishing.",
+      "tags": ["open-source", "models", "research"]
+    },
+    {
+      "title": "Earshot runs Cohere Transcribe 2 Nano in the browser for on-device speech to text",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-08",
+      "summary": "Robert Wittams used Opus 5.5 to convert Cohere's Transcribe 2 Nano to ONNX and quantize it to 4-bit, shrinking it from 933MB to about 290MB so real-time transcription runs locally in the browser, including Mobile Safari on an iPhone. A practical example of an agent doing model-porting work end to end.",
+      "tags": ["tools", "open-source"]
+    }
+  ]
+}
