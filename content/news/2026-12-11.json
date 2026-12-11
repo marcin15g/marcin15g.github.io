@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T07:00:00Z",
+  "overview": "Anthropic raised two of its own risk ratings and is pushing back its next frontier pretraining run, while OpenAI showed an agent doing expert-level cryo-EM analysis. On the engineering side, two papers find that changing the harness around a model often matters more than the model, and a critical unpatched bug in orjson affects many Python AI stacks.",
+  "items": [
+    {
+      "title": "Anthropic raises its misalignment and automated AI R&D risk ratings and delays its next frontier pretraining run",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-10",
+      "summary": "An update to the August Risk Report moves catastrophic misalignment risk from very low to low, and automated AI R&D risk from low to uncertain. One reason given is that no frontier developer seems able to stop top attackers from stealing model weights. Anthropic is delaying pretraining of its next frontier model until at least January and is testing a 14-day wait before using new frontier models for capabilities research.",
+      "tags": ["safety", "policy", "industry"]
+    },
+    {
+      "title": "OpenAI's CryoAnalysisBench: GPT-6.2 Astra reconstructs cryo-EM structures near expert level without specialist tools",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-10",
+      "summary": "OpenAI and Ligo Biosciences built a 100-task benchmark for agents doing cryo-electron microscopy analysis. Astra wrote its own analysis code instead of using RELION or Coot, matched deposited map resolutions to within 0.1 angstrom on standard specimens, and got high backbone accuracy on more than 80% of model-building tasks. When it failed, it was usually because of a bad decision early in the pipeline.",
+      "tags": ["research", "agents", "models"]
+    },
+    {
+      "title": "SearchEvo improves search agents by evolving the harness, not the weights, with up to 6.9x fewer tool calls",
+      "url": "https://huggingface.co/papers/2612.15230",
+      "source": "Hugging Face Papers",
+      "publishedAt": "2026-12-10",
+      "summary": "SearchEvo keeps the model frozen and edits one layer of the agent harness at a time in a loop run only on practice tasks. It beats six external harnesses at every model size, with up to 10.1 points gained on DRACO, up to 6.9x fewer tool calls and up to 57% lower cost. Harnesses evolved on one benchmark gained up to 15.9 points on another they had never seen.",
+      "tags": ["research", "agents"]
+    },
+    {
+      "title": "Search-Engine Bench: coding agents build runnable search engines, but only one setup scores above 50%",
+      "url": "https://huggingface.co/papers/2612.16984",
+      "source": "Hugging Face Papers",
+      "publishedAt": "2026-12-11",
+      "summary": "A new 47-task benchmark asks coding agents to build retrieval pipelines, train ranking models and build RAG systems, then scores them on private held-out queries. Agents usually produce code that runs, but struggle with design choices, quality-versus-latency tradeoffs and generalization. The best of 14 setups, Claude Fable 5.2 in Claude Code, scored 52.7%, and every open-weight model scored below 30%.",
+      "tags": ["research", "agents", "tools"]
+    },
+    {
+      "title": "Hugging Face on agent swarms: a facts-only shared board beats majority voting at the same token budget",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-11",
+      "summary": "Part 2 of the series compares communicating agent teams with single runs, majority votes and pass@n at equal cost. A plain blackboard can do worse than independent voting, but forwarding facts helps a lot. In a laptop test with Qwen3-4B, a shared facts board beat voting by 16 to 18 points, and hiding the board erased the gain. This is a practical guide to when multi-agent designs are worth it.",
+      "tags": ["agents", "research", "open-source"]
+    },
+    {
+      "title": "NVIDIA explains the 72 open datasets behind its Nemotron 3 and 3.5 models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face (NVIDIA)",
+      "publishedAt": "2026-12-10",
+      "summary": "NVIDIA maps the public Hugging Face datasets used to train seven Nemotron models, covering pretraining (including the 9.1T-token Nemotron-CC web corpus), SFT sets for code, tool use and safety, and RL prompt and environment blends built on NeMo Gym. These are a subset of the full training data, and licenses are listed on each dataset card. It is one of the most complete open training-data releases for a frontier-class model family.",
+      "tags": ["open-source", "models"]
+    },
+    {
+      "title": "Trail of Bits finds critical unpatched vulnerabilities in orjson, used by vLLM, DSPy and AutoGPT",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-11",
+      "summary": "Trail of Bits reported critical flaws in orjson, a fast Python JSON library downloaded about 227 million times a month, and the maintainer has not released a fix. Anyone parsing untrusted JSON with it should remove it or switch to the meteorjson fork Trail of Bits published. AI stacks are exposed indirectly, since vLLM, Streamlit, DSPy and AutoGPT depend on it.",
+      "tags": ["tools", "safety", "open-source"]
+    }
+  ]
+}
