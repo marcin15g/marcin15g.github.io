@@ -3,9 +3,11 @@ import ParticleField from "@/components/ParticleField";
 import RevealObserver from "@/components/RevealObserver";
 import { ArrowIcon, GitHubIcon, LinkedInIcon } from "@/components/Icons";
 import {
+  coreStack,
   courses,
   education,
   experience,
+  featuredProject,
   profile,
   projects,
   skills,
@@ -13,6 +15,7 @@ import {
 import portrait from "@/public/images/portrait.jpg";
 
 const nav = [
+  { id: "featured", label: "featured" },
   { id: "about", label: "about" },
   { id: "experience", label: "experience" },
   { id: "projects", label: "projects" },
@@ -77,17 +80,39 @@ export default function Home() {
           <p className="hero-role">{profile.role}</p>
           <p className="hero-tagline">{profile.tagline}</p>
           <nav className="hero-links" aria-label="Quick links">
-            {nav.slice(0, 3).map((item) => (
-              <a key={item.id} href={`#${item.id}`} className="bracket-link">
-                <span aria-hidden="true">[</span>
-                <span className="bracket-label">{item.label}</span>
-                <span aria-hidden="true">]</span>
-              </a>
-            ))}
+            <a href="#featured" className="button primary">
+              View featured project
+              <ArrowIcon className="icon-sm" />
+            </a>
+            <a href="#contact" className="button">Get in touch</a>
           </nav>
-          <a className="scroll-cue" href="#about" aria-label="Scroll to about">
+          <a className="scroll-cue" href="#featured" aria-label="Scroll to featured project">
             <span />
           </a>
+        </section>
+
+        <section id="featured" className="section featured" aria-labelledby="featured-title">
+          <div className="card featured-card">
+            <p className="project-context">{featuredProject.context}</p>
+            <h2 id="featured-title" className="section-heading">{featuredProject.name}</h2>
+            <p className="featured-summary">{featuredProject.summary}</p>
+            <dl className="featured-scope">
+              {featuredProject.scope.map(({ value, label }) => (
+                <div key={label}>
+                  <dt>{label}</dt>
+                  <dd>{value}</dd>
+                </div>
+              ))}
+            </dl>
+            <ul className="featured-points">
+              {featuredProject.points.map(({ title, detail }) => (
+                <li key={title}>
+                  <h3>{title}</h3>
+                  <p>{detail}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
         </section>
 
         <section id="about" className="section" aria-labelledby="about-title">
@@ -107,7 +132,7 @@ export default function Home() {
                   <strong>ad tech → fintech</strong> domain background
                 </li>
                 <li>
-                  <strong>AI-driven</strong> engineering advocate
+                  <strong>Core stack</strong> {coreStack.join(" · ")}
                 </li>
               </ul>
             </div>
@@ -176,8 +201,7 @@ export default function Home() {
         <section id="projects" className="section" aria-labelledby="projects-title">
           <SectionHeading id="projects-title" index="03" title="selected work" />
           <p className="section-lead reveal">
-            Highlights from client and company projects. The code is private, so here&apos;s
-            what they do and how I contributed.
+            A live build, an open-source contribution, and selected projects from client work.
           </p>
           <ul className="project-grid">
             {projects.map((project, i) => (
@@ -200,7 +224,7 @@ export default function Home() {
                   ))}
                 </ul>
                 {project.link && (
-                  <a className="project-link" href={project.link.href} target="_blank" rel="noreferrer">
+                  <a className="project-link" href={project.link.href}>
                     {project.link.label}
                     <ArrowIcon className="icon-sm" />
                   </a>

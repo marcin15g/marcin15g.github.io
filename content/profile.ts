@@ -35,15 +35,14 @@ export const profile = {
   name: "Marcin Grzebyk",
   role: "Senior Software Engineer",
   tagline:
-    "Full-stack developer building complex web applications — and the AI agents that help ship them.",
+    "I build full-stack financial applications and AI tooling for software teams, using TypeScript, React, Node.js, and AWS.",
   siteUrl: "https://marcin15g.github.io",
   links: {
     github: "https://github.com/marcin15g",
     linkedin: "https://www.linkedin.com/in/marcin-grzebyk-28949b1a1",
   },
   about: [
-    "I'm a full-stack developer who started out in ad tech — aligning ads on publisher sites and writing the tracking scripts behind them — and grew into building and maintaining complex web applications. Today I'm a Senior Software Engineer at GFT Technologies, building full-stack features for a global vehicle brand's financial-services platform.",
-    "Lately I'm most excited about AI-driven engineering: I designed and delivered an agentic platform that takes work from chat, the CLI, Jira, Azure DevOps, GitHub PR mentions or a schedule and turns it into vulnerability fixes, PR reviews and small code changes. I like owning work end to end — from requirements with stakeholders, through API contracts, to the UI.",
+    "I'm a Senior Software Engineer at GFT Technologies, building financial applications for a global vehicle brand. I started in ad tech and now take features from stakeholder requirements through API design to the UI.",
     "Away from the keyboard you'll find me looking after my terrariums, riding motorcycles, or gaming.",
   ],
   startedYear: 2018,
@@ -56,14 +55,11 @@ export const experience: Role[] = [
     start: "2023-10",
     end: null,
     points: [
-      "Delivering full-stack features for a global vehicle brand's financial-services digitalization program — financing, credit, insurance and warranty products across markets on every continent.",
-      "Building reusable, configurable UI components for multi-market, multi-brand customer journeys and designing REST API contracts with backend teams.",
-      "Designed the architecture for and delivered an agentic platform — 11 services on AWS, running the Codex SDK on Amazon Bedrock AgentCore with Azure OpenAI models — that automates vulnerability fixes, PR reviews and small code changes.",
-      "Built backend services across the platform: a user-defined scheduler with DST-safe cron, optimistic locking and auto-disable on failure, plus team-scoped access that decides which repositories an agent can reach.",
-      "Led iterative design reviews, shipped features behind flags with a staged deploy order, and ran a code-level adoption audit across all services that became a prioritised fix plan.",
-      "Working directly with client project managers and stakeholders on requirements, estimation and solution design.",
+      "Build full-stack features for vehicle financing, credit, insurance, and warranties across markets.",
+      "Design reusable React components and REST API contracts with backend teams; work with client stakeholders on requirements and estimation.",
+      "Owned the architecture of an internal AI engineering platform and led its staged rollout.",
     ],
-    tech: ["React", "Node.js", "TypeScript", "AWS", "DynamoDB", "SQS", "EventBridge", "Codex SDK", "Bedrock AgentCore", "Azure OpenAI"],
+    tech: ["TypeScript", "React", "Node.js", "AWS"],
   },
   {
     title: "Experienced Software Engineer",
@@ -72,8 +68,7 @@ export const experience: Role[] = [
     end: "2023-10",
     points: [
       "Developed an internal credit risk platform that lets bank staff capture data, run calculations and generate compliant credit-granting reports.",
-      "Designed REST API contracts and set up and debugged Java backend services locally.",
-      "Implemented automated test coverage with WebdriverIO and Cucumber, plus SQL for test data; supported the team lead.",
+      "Designed REST API contracts and wrote end-to-end tests with WebdriverIO and Cucumber.",
     ],
     tech: ["Angular", "NgRx", "Redux", "PrimeNG", "WebdriverIO", "Cucumber"],
   },
@@ -84,8 +79,7 @@ export const experience: Role[] = [
     end: "2022-05",
     points: [
       "Built tracking logic for ad visibility and user engagement (clicks, hovers) on an ad automation platform.",
-      "Migrated the codebase to ES6 and upgraded it to the latest Node.js version.",
-      "Maintained an internal ad test-rendering tool and added unit test coverage.",
+      "Modernised the JavaScript and Node.js codebase and added tests for an internal ad rendering tool.",
     ],
     tech: ["JavaScript", "Node.js"],
   },
@@ -95,9 +89,7 @@ export const experience: Role[] = [
     start: "2020-10",
     end: "2021-07",
     points: [
-      "Contributed to Prebid.js, the open-source header bidding library, and maintained a proprietary adapter.",
-      "Implemented new responsive ad formats for desktop and mobile, improving viewability and CTR.",
-      "Built an internal service status page and a headless-Chrome QA tool that screenshots ads on publisher sites.",
+      "Contributed to Prebid.js and built responsive ad formats and automated ad rendering checks.",
     ],
     tech: ["JavaScript", "Angular", "Express", "PostgreSQL", "AWS S3"],
   },
@@ -107,8 +99,7 @@ export const experience: Role[] = [
     start: "2019-12",
     end: "2020-10",
     points: [
-      "Handled ad display and tracking issues for clients in a distributed, international team.",
-      "Wrote JavaScript loaded alongside ads and tracking scripts for viewability and clicks, cross-browser on desktop and mobile.",
+      "Supported publisher integrations and wrote cross-browser JavaScript for viewability and click tracking.",
     ],
     tech: ["JavaScript", "CSS"],
   },
@@ -123,21 +114,45 @@ export const experience: Role[] = [
   },
 ];
 
+export const coreStack = ["TypeScript", "React", "Node.js", "AWS"];
+
+export const featuredProject = {
+  name: "AI engineering platform",
+  context: "GFT Technologies · featured work",
+  summary:
+    "I designed and delivered a platform that turns requests from engineering tools into pull request reviews, vulnerability fixes, and small code changes.",
+  scope: [
+    { value: "11", label: "AWS services" },
+    { value: "6", label: "ways to start a run" },
+  ],
+  points: [
+    {
+      title: "Meet developers where they work",
+      detail: "The platform accepts work from chat, the CLI, Jira, Azure DevOps, GitHub pull request mentions, and recurring schedules.",
+    },
+    {
+      title: "Make scheduled runs predictable",
+      detail: "I built a scheduler that handles daylight saving time, uses optimistic locking to prevent overlapping updates, and pauses schedules after repeated failures.",
+    },
+    {
+      title: "Keep access scoped to the team",
+      detail: "I built self-service team access and role-based permissions that control which repositories an agent can reach.",
+    },
+  ],
+};
+
 export const projects: Project[] = [
   {
-    name: "Agentic engineering platform",
-    context: "GFT Technologies · current role",
+    name: "AI news publishing pipeline",
+    context: "Personal project · public",
     summary:
-      "An AI agent platform that takes work from chat, the CLI, Jira, Azure DevOps, GitHub PR mentions or a schedule and ships the change.",
+      "A scheduled Claude agent collects and summarises AI stories. It opens a pull request with that day’s digest.",
     points: [
-      "Designed the architecture and delivered 11 services on AWS, running the Codex SDK on Amazon Bedrock AgentCore with Azure OpenAI models.",
-      "Automates vulnerability fixes, pull request reviews and small code changes, with agent behaviour driven by a 15-skill library.",
-      "Six trigger channels — web chat, CLI, Jira, Azure DevOps, GitHub PR mentions and cron schedules.",
-      "Added scheduled, recurring agent runs on DynamoDB and EventBridge, with optimistic locking, auto-disable on repeated failures and CloudWatch metrics.",
-      "Built self-service team access with Cognito sign-in and role-based permissions across services, and closed an internal-route exposure in the API gateway layer.",
-      "Ran a code-level adoption audit across all services and turned it into a prioritised fix plan.",
+      "GitHub Actions validates each digest and only auto-merges changes that add news files.",
+      "The static build publishes the archive and RSS feed on GitHub Pages.",
     ],
-    tags: ["OpenAI Codex", "Bedrock AgentCore", "Azure OpenAI", "AI agents", "AWS", "Serverless", "DynamoDB", "SQS", "Jira"],
+    tags: ["Next.js", "Claude Code", "GitHub Actions", "RSS"],
+    link: { label: "Open the live digest", href: "/news/" },
   },
   {
     name: "Credit risk platform",
@@ -157,11 +172,10 @@ export const projects: Project[] = [
     summary:
       "Work on the open-source header bidding library used across the ad tech industry.",
     points: [
-      "Contributed to the Prebid.js codebase.",
-      "Maintained a proprietary bidder adapter passing modified parameters to the ad server.",
+      "Added supply-chain object support to the JustPremium bidder adapter.",
     ],
     tags: ["JavaScript", "Open source", "Ad tech"],
-    link: { label: "Prebid.js on GitHub", href: "https://github.com/prebid/Prebid.js" },
+    link: { label: "View my Prebid.js pull request", href: "https://github.com/prebid/Prebid.js/pull/7506" },
   },
   {
     name: "Ad QA screenshot tool",
