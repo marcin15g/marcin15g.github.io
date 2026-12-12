@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T08:14:04.358Z",
+  "overview": "OpenAI released GPT-6.3 Astra with a mode for long-running work. The tooling updates are about making that work easier to manage: Claude Code can resume partly finished workflows, Codex improves telemetry, and GitHub Desktop keeps work and personal commit identities separate.",
+  "items": [
+    {
+      "title": "OpenAI releases GPT-6.3 Astra with persistent mode and audio and video input",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-11",
+      "summary": "GPT-6.3 Astra is rolling out in ChatGPT, Codex and the API. Persistent mode in Codex and the Responses API lets a single task run for hours, while native audio and video inputs make it possible to review recordings without relying on a transcript alone. API token prices are unchanged from 6.2 Astra.",
+      "tags": [
+        "models",
+        "agents",
+        "tools"
+      ]
+    },
+    {
+      "title": "Claude Code can resume interrupted workflows without rerunning completed agents",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-10",
+      "summary": "Claude Code 2.1.345 can resume a failed or stopped workflow from its workflow list, keeping work from agents that already finished. It also adds model, request cost and context-window information to OpenTelemetry, useful for finding where long workflows spend their budget.",
+      "tags": [
+        "agents",
+        "tools"
+      ]
+    },
+    {
+      "title": "Codex 0.177.0 exports telemetry through the managed gateway",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "source": "OpenAI Codex",
+      "publishedAt": "2026-12-11",
+      "summary": "The release lets managed installations export OpenTelemetry signals through their gateway with existing credentials. It also preserves live output and editor state when switching between chats and tasks, making it easier to follow several coding jobs at once.",
+      "tags": [
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Hermes Agent 1.0.2 brings desktop builds back in sync with the CLI",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2",
+      "source": "Nous Research",
+      "publishedAt": "2026-12-11",
+      "summary": "The patch restores current macOS, Windows and Linux desktop downloads alongside the CLI and Docker distributions. It also adds clearer status and an undo point for files replaced during a profile import, which helps when moving an agent setup between machines.",
+      "tags": [
+        "agents",
+        "open-source"
+      ]
+    },
+    {
+      "title": "GitHub Desktop 4.0 uses the commit identity assigned to each repository",
+      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "source": "GitHub",
+      "publishedAt": "2026-12-10",
+      "summary": "GitHub Desktop now takes the commit identity from the account assigned to the repository, reducing mix-ups between work and personal email addresses. Copilot can also propose splitting a working tree into smaller, focused commits.",
+      "tags": [
+        "tools",
+        "agents"
+      ]
+    }
+  ]
+}
