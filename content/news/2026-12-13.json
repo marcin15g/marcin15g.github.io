@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T08:12:00.063Z",
+  "overview": "This edition looks at how to make AI workflows cheaper, more predictable, and easier to evaluate: structured decisions in Copilot, model routing measured on live traffic, and a repeatable way to score generated speech. It also covers a Rust inference engine and fixes for concurrent agent runs.",
+  "items": [
+    {
+      "title": "GitHub Copilot opens structured decision models to CLI and SDK users",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-12",
+      "summary": "In public preview, the Copilot SDK can ask up to 32 fixed-choice questions about the same input in one call. The CLI can also return text or JSONL without an interactive session, which makes the feature worth testing for narrow steps such as issue triage without asking a general-purpose agent to generate a free-form answer.",
+      "tags": [
+        "tools",
+        "models"
+      ]
+    },
+    {
+      "title": "LangChain reports a 42% cost reduction from routing requests between two models",
+      "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+      "source": "LangChain",
+      "publishedAt": "2026-12-12",
+      "summary": "LangChain routed requests on its internal agent by how open-ended they were and reports that average cost per thread fell from $1.94 to $1.13 versus always using Opus, with no meaningful change in the outcomes it tracked. The useful pattern is to check completion, user friction, and merged pull requests on live traffic before treating lower token spend as a win.",
+      "tags": [
+        "agents",
+        "industry"
+      ]
+    },
+    {
+      "title": "Cloudflare open-sources Infire, a Rust reference engine for GPU inference",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "source": "Cloudflare",
+      "publishedAt": "2026-12-11",
+      "summary": "Cloudflare published Infire under Apache 2.0 as research code, not a production-ready serving stack. In its Kimi K2.7 Code test on eight H200 GPUs, it reports up to about 44% faster prompt processing and 14% faster decoding than the tested SGLang configuration at higher concurrency. Treat that as a result for a particular model and workload, not a universal speedup.",
+      "tags": [
+        "open-source",
+        "tools",
+        "hardware"
+      ]
+    },
+    {
+      "title": "OpenAI shows how to turn voice tuning into a repeatable audio evaluation",
+      "url": "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
+      "source": "OpenAI Developers",
+      "publishedAt": "2026-12-11",
+      "summary": "OpenAI shows how to keep a test script constant while changing voice instructions, then use an audio model to score pronunciation and regional fit and point reviewers to timestamps. Its Spanish example illustrates why to score accent separately from naturalness: voices that sounded equally natural scored differently on the target accent.",
+      "tags": [
+        "tools",
+        "research"
+      ]
+    },
+    {
+      "title": "LangGraph 1.3.3 fixes overlapping runs and deprecates v3 event streaming",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
+      "source": "LangGraph releases",
+      "publishedAt": "2026-12-12",
+      "summary": "The release fixes a case where two runs sharing a TranscriptChannel thread could not both finish, and stops async runs when saving state fails. Teams upgrading an agent with live progress updates should check their event-streaming integration as well as regression-test concurrent runs on the same thread.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    }
+  ]
+}
