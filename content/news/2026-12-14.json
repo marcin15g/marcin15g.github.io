@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T08:07:52.439Z",
+  "overview": "This edition covers open model checkpoints you can compare, less repetitive sign-in for headless Copilot workers, and a cross-agent connector import. It also looks at what evidence ships with AI-generated research and how an agent's desktop updater handles a running background process.",
+  "items": [
+    {
+      "title": "Aleph Alpha releases Bienenelfe-Mini with checkpoints from multiple training stages",
+      "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+      "source": "Aleph Alpha",
+      "publishedAt": "2026-12-12",
+      "summary": "Bienenelfe-Mini is an English and German reasoning model with 11.9 billion total parameters and 650 million active per token. Aleph Alpha released weights under Apache 2.0, including base and intermediate post-training checkpoints. That gives teams a way to run the same evaluation across training stages instead of comparing models with different architectures.",
+      "tags": [
+        "models",
+        "research",
+        "open-source"
+      ]
+    },
+    {
+      "title": "GitHub Copilot CLI preview reuses MCP logins across headless processes",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-4",
+      "source": "GitHub Copilot CLI releases",
+      "publishedAt": "2026-12-13",
+      "summary": "The prerelease lets headless Copilot CLI servers share MCP OAuth sessions when they use the same Copilot home directory. That could reduce repeat sign-ins when restarting local workers; use separate directories where processes shouldn't share an identity.",
+      "tags": [
+        "tools",
+        "agents"
+      ]
+    },
+    {
+      "title": "DeepSeek Harness release candidate adds a pull request review workspace and connector imports",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1",
+      "source": "DeepSeek Harness releases",
+      "publishedAt": "2026-12-12",
+      "summary": "The first 0.3.0 release candidate adds a view for reviewing pull requests and discussing them with the agent, along with a manager for MCP and CLI connectors. It can import MCP server definitions from Codex and Claude Code, which lowers the setup cost of comparing the tools against the same project.",
+      "tags": [
+        "tools",
+        "agents",
+        "open-source"
+      ]
+    },
+    {
+      "title": "OpenAI adds 12 manuscripts to its public AI mathematics repository",
+      "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+      "source": "OpenAI math repository",
+      "publishedAt": "2026-12-12",
+      "summary": "The December 12 update organizes the new manuscripts into three related groups and links to supporting proof artifacts. The repository treats these as research material, not polished papers or verified claims of priority. It's an example of publishing machine-checkable evidence alongside model output where that evidence exists.",
+      "tags": [
+        "research",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Hermes Agent 1.0.3 changes how Windows updates handle its background process",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+      "source": "Hermes Agent releases",
+      "publishedAt": "2026-12-12",
+      "summary": "Hermes shipped a stabilization update across desktop, CLI, containers, and its cloud service. The new Windows updater lets the gateway finish and stop before replacing the app; the maintainers document a separate upgrade step for affected older versions. The release also discloses a waived Linux desktop end-to-end test, so teams relying on it may want to run their own smoke test.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    }
+  ]
+}
