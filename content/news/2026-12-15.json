@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T07:43:45.746Z",
+  "overview": "DeepSeek's new checkpoint raises a useful benchmarking question: how much of the gain follows the model into another harness? This edition also covers real-time desktop control, reproducible weather ensembles, GPU profiling, and the cost of individual agent sessions.",
+  "items": [
+    {
+      "title": "DeepSeek updates V4.1 Flash and publishes the 1214 weights under MIT",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "source": "DeepSeek API Docs",
+      "publishedAt": "2026-12-14",
+      "summary": "DeepSeek's updated checkpoint scored 61.1 on Terminal-Bench 4.1 in the company's tests, up from 39.2 for the October checkpoint. The coding results use the Claude Code harness, so treat the gain as a reason to run your own regression suite rather than as a prediction for every agent setup.",
+      "tags": [
+        "models",
+        "agents",
+        "open-source"
+      ]
+    },
+    {
+      "title": "OpenAI launches Skydive for real-time computer use in ChatGPT for Mac",
+      "url": "https://openai.com/index/meet-skydive/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-14",
+      "summary": "Skydive can look at the Mac screen and operate apps while the user steers it by voice or text. The initial rollout covers Business Premium globally and Pro outside the EEA, UK, and Switzerland. For teams building similar tools, the interface is worth studying for how it lets users steer ongoing work instead of waiting for a background run to finish.",
+      "tags": [
+        "agents",
+        "tools"
+      ]
+    },
+    {
+      "title": "Hugging Face adds WeatherNext 2 to Transformers",
+      "url": "https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-14",
+      "summary": "Community-converted PyTorch checkpoints let developers run Google DeepMind's weather model through Transformers and generate several plausible forecasts from the same starting conditions. The tutorial uses a smaller checkpoint that can run on a single GPU or CPU, making it easier to try probability-aware forecasts without setting up the full-resolution model.",
+      "tags": [
+        "models",
+        "open-source",
+        "research"
+      ]
+    },
+    {
+      "title": "Transformers profiling finds GPU idle time hidden in a generation stop check",
+      "url": "https://huggingface.co/blog/huggingface/is-your-gpu-hungry-finding-idle-time-in-transforme",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-13",
+      "summary": "In one compiled Gemma 3 1B benchmark, a host-side stopping check left the GPU idle for 29% of generation, and deferring it reduced end-to-end latency by 15.2%. The practical lesson is to trace both host and device before blaming slow kernels or extrapolating from a CPU profile.",
+      "tags": [
+        "tools",
+        "research",
+        "hardware"
+      ]
+    },
+    {
+      "title": "AWS explains how Bedrock AgentCore attributes costs to individual agent sessions",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-14",
+      "summary": "AWS's re:Invent recap explains how the cost visibility preview estimates spend by session and agent, then links expensive runs to model and tool calls in a trace. Publishing those estimates to CloudWatch also gives teams a way to alert on dollar thresholds instead of waiting for the monthly bill.",
+      "tags": [
+        "agents",
+        "tools",
+        "industry"
+      ]
+    }
+  ]
+}
