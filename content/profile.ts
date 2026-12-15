@@ -24,6 +24,13 @@ export type SkillGroup = { name: string; items: string[] };
 
 export type Course = { name: string; date: string };
 
+export type Certification = {
+  name: string;
+  issuer: string;
+  date: string; // YYYY-MM
+  credential: Link;
+};
+
 export type Education = {
   degree: string;
   school: string;
@@ -214,6 +221,18 @@ export const skills: SkillGroup[] = [
   {
     name: "Security, architecture & process",
     items: ["AWS Cognito", "OAuth 2.0 / PKCE", "Role-based access control", "Architecture & design reviews (ADRs)", "Feature flags & staged rollouts", "Requirements & estimation", "Jira & Bitbucket"],
+  },
+];
+
+export const certifications: Certification[] = [
+  {
+    name: "Claude Architect Foundation",
+    issuer: "Anthropic",
+    date: "2026-12",
+    credential: {
+      label: "Verify on Credly",
+      href: "https://www.credly.com/badges/59067695-a6b1-4963-a3c6-a2040997a8eb/public_url",
+    },
   },
 ];
 

@@ -7,7 +7,8 @@ by the workflow in `.github/workflows/deploy.yml` on every push to `master`.
 
 ## Editing content
 
-All text — about, experience, projects, skills, courses, education and links —
+All text — about, experience, projects, skills, certifications, courses,
+education and links —
 lives in [`content/profile.ts`](content/profile.ts). Edit it and push; the page
 rebuilds automatically.
 
