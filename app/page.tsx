@@ -3,6 +3,7 @@ import ParticleField from "@/components/ParticleField";
 import RevealObserver from "@/components/RevealObserver";
 import { ArrowIcon, GitHubIcon, LinkedInIcon } from "@/components/Icons";
 import {
+  certifications,
   coreStack,
   courses,
   education,
@@ -252,6 +253,25 @@ export default function Home() {
               </div>
             ))}
           </div>
+
+          <h3 className="subheading reveal">certifications</h3>
+          <ul className="edu-list">
+            {certifications.map((c) => (
+              <li key={c.name} className="card edu reveal">
+                <div>
+                  <h4>{c.name}</h4>
+                  <p className="company">{c.issuer}</p>
+                  <a className="project-link cert-link" href={c.credential.href} target="_blank" rel="noreferrer">
+                    {c.credential.label}
+                    <ArrowIcon className="icon-sm" />
+                  </a>
+                </div>
+                <p className="dates">
+                  <time dateTime={c.date}>{formatMonth(c.date)}</time>
+                </p>
+              </li>
+            ))}
+          </ul>
 
           <h3 className="subheading reveal">courses</h3>
           <ul className="edu-list">

@@ -529,6 +529,10 @@ a {
   font-weight: 600;
 }
 
+.cert-link {
+  margin-top: 0.5rem;
+}
+
 @media (max-width: 640px) {
   .edu {
     flex-direction: column;
