@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T08:14:14.786Z",
+  "overview": "This edition looks at how teams can measure and constrain coding agents: Claude Code can test review rules against historical pull requests, Sakana opens its coding harness, and GitHub expands automated fixes. The other notable releases are an open-weight model in Copilot and a music API that can edit a section without restarting the track.",
+  "items": [
+    {
+      "title": "Claude Code can test changes to review rules on past pull requests",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-14",
+      "summary": "The /eval-builder beta lets paid Claude users run code review on previous pull requests to see whether edits to REVIEW.md help. Teams can use a few known misses and false positives as regression cases before changing the rules for every review.",
+      "tags": [
+        "tools",
+        "agents"
+      ]
+    },
+    {
+      "title": "Sakana releases an Apache-licensed coding harness alongside Fugu Max v2",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "source": "Sakana AI",
+      "publishedAt": "2026-12-15",
+      "summary": "Sakana Code ships a macOS and Linux CLI with an Apache 2.0 engine, while its default orchestration model, Fugu Max v2, is available through a separate hosted API. The open harness gives teams a way to inspect how context and tools are managed instead of attributing every result to model choice.",
+      "tags": [
+        "tools",
+        "agents",
+        "open-source"
+      ]
+    },
+    {
+      "title": "GitHub Agent Merge expands to review feedback and code scanning alerts",
+      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-15",
+      "summary": "Cloud Agent Merge can now address selected human or Copilot review feedback and code scanning alerts, with rollout policies at the repository or organization level. Start with one predictable category and review the resulting diffs before enabling it broadly, since usage is billed to the pull request opener.",
+      "tags": [
+        "agents",
+        "tools"
+      ]
+    },
+    {
+      "title": "Kimi K3.1 Pro rolls out to usage-billed GitHub Copilot plans",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-15",
+      "summary": "GitHub is making Moonshot's open-weight coding model available across the CLI, cloud agent and supported IDEs through Fireworks AI. It is off by default for Business and Enterprise and unavailable on annual plans that still use premium requests, so check the policy and billing mode before adding it to a team comparison.",
+      "tags": [
+        "models",
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Google's Lyria 4 adds targeted audio edits to the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "source": "Google DeepMind",
+      "publishedAt": "2026-12-15",
+      "summary": "Lyria 4 builds on a timestamped song outline so users can revise sections or instruments without generating the whole track again. For developers building audio editors, that makes a revision workflow possible, but the Gemini API currently accepts instrumental uploads only.",
+      "tags": [
+        "models",
+        "tools"
+      ]
+    }
+  ]
+}
