@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T08:22:50.700Z",
+  "overview": "This edition focuses on making agent work easier to resume, trace, and review. Vercel adds durable execution to its AI SDK harness, Claude exposes more of the model calls behind an agent run, and GitHub gives reviewers a place to inspect evidence tied to a specific commit.",
+  "items": [
+    {
+      "title": "Vercel adds crash recovery to HarnessAgent v2",
+      "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+      "source": "Vercel",
+      "publishedAt": "2026-12-16",
+      "summary": "With a stable agent ID and a durable backend such as Postgres, runs can recover from crashes and sessions can continue across processes. The release includes adapters for Claude Code, Codex, OpenCode, Pi and fx; without a durable backend, execution still works as before.",
+      "tags": [
+        "agents",
+        "tools"
+      ]
+    },
+    {
+      "title": "Claude traces the model calls behind advisor and compaction operations",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-16",
+      "summary": "Advisor calls and Managed Agents compaction requests now expose model and token usage on the underlying model-request spans. If your dashboards read token counts directly from compaction spans, update their queries before relying on them for cost comparisons.",
+      "tags": [
+        "agents",
+        "tools"
+      ]
+    },
+    {
+      "title": "GitHub gives pull requests an Artifacts tab for review evidence",
+      "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-15",
+      "summary": "The public preview adds Markdown and interactive HTML attachments that can be tied to a specific commit. CI can publish a visual diff or performance report so reviewers can see both what was measured and which version was tested.",
+      "tags": [
+        "tools",
+        "agents"
+      ]
+    },
+    {
+      "title": "Interactive MCP Apps arrive in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-16",
+      "summary": "A connected MCP server can return an interactive view that opens in the conversation or, for supported views, the side panel. That gives teams a way to inspect a latency chart or architecture diagram alongside the chat instead of reducing every tool response to text.",
+      "tags": [
+        "tools",
+        "agents"
+      ]
+    },
+    {
+      "title": "Anthropic moves its Economic Index data to a monthly release",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-15",
+      "summary": "The December release provides standardized monthly datasets through October for Claude Chat and Cowork, the first-party API, and Claude Code. The shorter reporting cadence makes usage trends easier to track, but the data describes Anthropic's products rather than the whole AI market.",
+      "tags": [
+        "research",
+        "industry"
+      ]
+    }
+  ]
+}
