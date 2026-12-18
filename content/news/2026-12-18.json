@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T07:36:27.473Z",
+  "overview": "Two new voice APIs take different approaches to talking while work gets done: Google offers a model that can listen and speak at the same time, while Meta can delegate work to an agent you already run. Mistral previews two downloadable models, Copilot syncs personal cloud-session settings, and OpenCode moves its desktop app off Electron.",
+  "items": [
+    {
+      "title": "Mistral previews Mistral 5 Nano and Flash with downloadable weights",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Mistral",
+      "publishedAt": "2026-12-17",
+      "summary": "Both models are available in preview through Mistral's API and as downloadable weights under its Ecosystem Open-Weight 5 license. Nano has lower published token prices than Flash, making it a sensible first candidate for a cost-and-quality comparison on your own coding tasks. Check the license before planning a commercial deployment.",
+      "tags": [
+        "models",
+        "tools"
+      ]
+    },
+    {
+      "title": "Meta adds a realtime voice API that can delegate to your existing agent",
+      "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+      "source": "Meta for Developers",
+      "publishedAt": "2026-12-17",
+      "summary": "Muse Realtime Voice handles conversation over a WebSocket and can hand off tool work or deeper reasoning to an existing agent while keeping the conversation going. That lets teams test a spoken interface without replacing their agent or moving its tools and policies to a new backend.",
+      "tags": [
+        "models",
+        "agents",
+        "tools"
+      ]
+    },
+    {
+      "title": "Gemini Live Duplex 1 can listen and speak at the same time",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Google",
+      "publishedAt": "2026-12-16",
+      "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1 in Google AI Studio and the Live Interactions API. Duplex can listen while speaking, so evaluate interruptions and how the session recovers from them, not just how quickly the first audio arrives.",
+      "tags": [
+        "models",
+        "tools"
+      ]
+    },
+    {
+      "title": "GitHub Copilot cloud sessions can load personal settings from dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-17",
+      "summary": "After enabling sync, Copilot loads personal skills, custom agents, and instructions from a dotfiles repository across cloud sessions, including those started on GitHub Mobile. That makes personal defaults portable without copying them into each project repository.",
+      "tags": [
+        "tools",
+        "agents"
+      ]
+    },
+    {
+      "title": "OpenCode 2.6.0 moves its desktop and embedded web UI to Rune",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.0",
+      "source": "OpenCode",
+      "publishedAt": "2026-12-17",
+      "summary": "The desktop app moves off Electron and the embedded web interface now uses the same Rune runtime. The release includes automatic migration from 2.5.1 and retires the beta desktop channel, so teams distributing the client should check their install and update instructions.",
+      "tags": [
+        "tools",
+        "open-source"
+      ]
+    }
+  ]
+}
