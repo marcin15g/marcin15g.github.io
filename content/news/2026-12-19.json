@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T07:54:38.634Z",
+  "overview": "Gemini Helium is a new option for high-volume agent tasks, while SDK and CLI updates give teams more control over reviews and tool calls. An OpenAI study offers a useful test of that control: can reviewers tell what the agent decided?",
+  "items": [
+    {
+      "title": "Google releases Gemini Helium for high-volume workloads",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Google",
+      "publishedAt": "2026-12-18",
+      "summary": "Helium is available through the Gemini API and AI Studio. Google reports that it beat Hydrogen on SWE-sweep in two coding setups, including one that used parallel subagents. If you route work to a cheaper model, compare cost per completed task on the same harness rather than relying on token prices alone.",
+      "tags": [
+        "models",
+        "agents"
+      ]
+    },
+    {
+      "title": "OpenAI's Python Agents SDK adds per-agent approvals for local MCP tools",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+      "source": "OpenAI GitHub",
+      "publishedAt": "2026-12-18",
+      "summary": "Version 0.28.0 adds local MCP tool approvals that can vary by agent and an optional typed Agent2Agent client. It also moves the default speech synthesis path to Realtime over WebSockets, so test voice settings and network access before upgrading a deployed voice pipeline.",
+      "tags": [
+        "tools",
+        "agents",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Claude Code can review a stack of branches in one pass",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "source": "Anthropic GitHub",
+      "publishedAt": "2026-12-17",
+      "summary": "Claude Code 2.1.352 adds a review mode that reads a branch and the branches beneath it, then groups findings by branch. It also adds MCP permission rules that can match a single argument, so teams can distinguish between calls to the same tool without applying one blanket policy.",
+      "tags": [
+        "tools",
+        "agents"
+      ]
+    },
+    {
+      "title": "OpenAI measures how much of an agent's research work people can see",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18",
+      "summary": "In an internal study, Codex's final messages disclosed just under half of the research design decisions the team identified. Researchers answered 45% of the comprehension questions they attempted correctly. For engineering agents, that suggests testing whether reviewers can reconstruct consequential choices, not just whether they received a summary.",
+      "tags": [
+        "research",
+        "agents",
+        "safety"
+      ]
+    },
+    {
+      "title": "Anthropic plans to restrict LLM pretraining work on its next Opus model",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-18",
+      "summary": "Anthropic says its next Opus model will block work on LLM pretraining. Routine coding and work on non-LLM models are not intended targets, but the company expects some false positives and says users will be told when a block applies. Teams that use Claude for ML research should include those workloads in model-upgrade tests.",
+      "tags": [
+        "models",
+        "policy",
+        "safety"
+      ]
+    }
+  ]
+}
