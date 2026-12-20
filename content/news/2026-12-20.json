@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T08:15:21.063Z",
+  "overview": "Two open-weight releases target different jobs: one runs on supported desktops, while the other was trained with a harness for long tasks. The developer-tool updates bring live video into voice sessions and images into MCP tool results.",
+  "items": [
+    {
+      "title": "Meta releases Muse Glimmer 1.5 for local coding and vision",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "source": "Meta AI Research",
+      "publishedAt": "2026-12-18",
+      "summary": "Meta published Apache 2.0 weights for its 30B multimodal model, including quantized versions for supported desktops. Meta lists a 24 GB GPU and a 32 GB Mac among its 4-bit deployment options, with extra memory needed for context. That makes it worth testing on local code and image workflows where sending files to a hosted model is undesirable.",
+      "tags": [
+        "models",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Prime Intellect releases INTELLECT-4 with its agent training stack",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "source": "Prime Intellect",
+      "publishedAt": "2026-12-18",
+      "summary": "INTELLECT-4 is a 284B mixture-of-experts model with 13B active parameters and a 1M-token context window. Prime Intellect published the weights and core training and evaluation tools, and ran its own benchmark with the harness it trained the model to use. Treat those results as a measure of the model and harness together, not a prediction for a drop-in swap.",
+      "tags": [
+        "models",
+        "research",
+        "open-source"
+      ]
+    },
+    {
+      "title": "GPT-Live-1.2 adds live video to audio conversations in the API",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-18",
+      "summary": "The model can process a continuous video feed while listening and speaking. Developers can also tune how readily it speaks, which is worth testing with real pauses and interruptions in guided support flows rather than only testing whether it understands a still image.",
+      "tags": [
+        "models",
+        "tools"
+      ]
+    },
+    {
+      "title": "Claude Code makes skills from MCP servers generally available",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "source": "Anthropic GitHub",
+      "publishedAt": "2026-12-18",
+      "summary": "Claude Code 2.1.353 moves server-provided skills out of beta. Its headless JSON mode can also include earlier turn answers when background work starts another turn; if CI consumes that output, replay a multi-turn fixture to check that the parser keeps the right result.",
+      "tags": [
+        "tools",
+        "agents"
+      ]
+    },
+    {
+      "title": "Claude's MCP connector can pass tool-returned images to the model",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-18",
+      "summary": "In the new beta, images returned by a remote MCP tool are visible to Claude and appear in the tool-result block. A connector can now return a screenshot or chart directly for inspection, instead of relying on the application to fetch it and send it separately.",
+      "tags": [
+        "tools",
+        "agents"
+      ]
+    }
+  ]
+}
