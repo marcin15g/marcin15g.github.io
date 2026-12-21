@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T08:16:31Z",
+  "overview": "A quieter release window brought practical changes to coding and agent tooling: browser extensions for remote OpenCode sessions, more control over scheduled Hermes jobs, an SDK update from Qwen, and a new Claude Code backend for Pydantic AI.",
+  "items": [
+    {
+      "title": "OpenCode extends experimental GUI plugins to web and remote sessions",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6",
+      "source": "OpenCode",
+      "publishedAt": "2026-12-20",
+      "summary": "OpenCode 2.6.6 can load experimental GUI plugins in the browser and in Desktop sessions connected to a remote server. Plugin discovery and settings stay scoped to the server, so teams can test a remote extension without treating it as part of every local workspace.",
+      "tags": [
+        "tools",
+        "agents",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Hermes Agent adds staggered schedules and better webhook queuing",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+      "source": "Nous Research",
+      "publishedAt": "2026-12-20",
+      "summary": "Hermes Agent 1.0.8 lets scheduled jobs opt into staggered start times and queues distinct webhook events for the same job. Those changes matter when several automations share a backend: jobs need not all start together, and separate events can wait their turn.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Qwen Code updates the CLI bundled with its TypeScript SDK",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.58",
+      "source": "Qwen Code",
+      "publishedAt": "2026-12-20",
+      "summary": "Qwen Code SDK 0.1.58 ships CLI 0.30.8 built from the same source branch as the SDK. Pinning the SDK also fixes which CLI your Node.js integration exercises, so rerun integration tests when updating even if your own code has not changed.",
+      "tags": [
+        "tools",
+        "agents",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Pydantic AI adds a Claude Code backend and batch transcription",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0",
+      "source": "Pydantic AI",
+      "publishedAt": "2026-12-19",
+      "summary": "Pydantic AI 2.83.0 adds ClaudeAgentModel to run a Pydantic AI agent through Claude Code and a separate interface for batch speech-to-text. Teams already using the Python framework can evaluate a different agent backend without replacing the surrounding application, or handle recorded audio without running a live voice pipeline.",
+      "tags": [
+        "tools",
+        "agents",
+        "open-source"
+      ]
+    }
+  ]
+}
