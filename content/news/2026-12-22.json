@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T07:43:28Z",
+  "overview": "Anthropic shipped new Claude models and an updated coding client, while OpenAI introduced a limited enterprise program for its newest model. FineRich adds another option for local document understanding, and the proposed acquisition of Hugging Face faces growing political scrutiny.",
+  "items": [
+    {
+      "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Anthropic",
+      "publishedAt": "2026-12-21",
+      "summary": "Anthropic reports improvements in coding, analysis and visual tasks, with unchanged standard API rates of $4/$20 per million input/output tokens for Opus and $2/$10 for Sonnet. Both models require thinking to remain enabled, so applications that explicitly disable it need to adjust their requests and retest latency, token budgets and quality.",
+      "tags": [
+        "models",
+        "tools"
+      ]
+    },
+    {
+      "title": "OpenAI introduces Voyager with limited access to GPT-Ada",
+      "url": "https://openai.com/index/voyager/",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-21",
+      "summary": "Voyager is a program for selected companies and research organizations to work with emerging AI capabilities on specific problems. Its first model, GPT-Ada, will be accessible to partners through Codex, the API and partner platforms; this is a restricted rollout rather than a generally available model upgrade.",
+      "tags": [
+        "models",
+        "industry"
+      ]
+    },
+    {
+      "title": "Claude Code 2.1.354 adds file exchange with connectors",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "source": "Claude Code",
+      "publishedAt": "2026-12-21",
+      "summary": "The terminal, VS Code and desktop clients can now exchange local files with compatible connectors, subject to approvals and organization settings; headless mode does not support this yet. The release also changes model defaults on eligible plans and resets saved effort and auto-compaction preferences for the new 5.6 models, making configuration review worthwhile.",
+      "tags": [
+        "tools",
+        "agents"
+      ]
+    },
+    {
+      "title": "FineRich-4B model weights arrive for text-heavy image understanding",
+      "url": "https://huggingface.co/inclusionAI/finerich_4B",
+      "source": "inclusionAI on Hugging Face",
+      "publishedAt": "2026-12-21",
+      "summary": "InclusionAI uploaded FineRich-4B weights and a model card describing a vision-language model specialized for reading charts, documents and other dense images. Its ability to locate supporting text or reconstruct tables makes it a candidate for document extraction pipelines; assess accuracy against representative documents before relying on its outputs.",
+      "tags": [
+        "models",
+        "open-source"
+      ]
+    },
+    {
+      "title": "US senators call for antitrust scrutiny of NVIDIA's proposed Hugging Face acquisition",
+      "url": "https://www.commerce.senate.gov/press/dem/release/cantwell-warren-schumer-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-block-transaction-if-it-finds-violations-of-antitrust-law/",
+      "source": "US Senate Commerce Committee",
+      "publishedAt": "2026-12-21",
+      "summary": "Four senators asked the Department of Justice to examine whether the proposed deal would disadvantage rival hardware and software providers by combining a dominant GPU vendor with a major model distribution platform. The letter is not a decision on the transaction, but highlights why model portability and reproducible dependency pinning matter to teams using open-weight models.",
+      "tags": [
+        "industry",
+        "policy"
+      ]
+    }
+  ]
+}
