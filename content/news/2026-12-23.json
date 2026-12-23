@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T08:18:29Z",
+  "overview": "The latest updates emphasize cheaper multimodal inference, asynchronous batch workloads and more controllable agent execution. Kimi introduced a smaller model, Mistral expanded its audio lineup, and Vercel, OpenAI and OpenCode shipped developer-facing improvements.",
+  "items": [
+    {
+      "title": "Moonshot introduces Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "Moonshot AI",
+      "publishedAt": "2026-12-22",
+      "summary": "K3.2 Flash targets lower-cost everyday work with a million-token context and native image and video input. It has reached Kimi's apps and coding client, with API access and downloadable weights promised later; Moonshot acknowledges that K3.1 Pro is still stronger on difficult tasks.",
+      "tags": [
+        "models",
+        "tools"
+      ]
+    },
+    {
+      "title": "Vercel AI Gateway adds asynchronous batch processing in beta",
+      "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "source": "Vercel",
+      "publishedAt": "2026-12-22",
+      "summary": "The gateway now routes batch jobs through providers' native batch APIs at their discounted rates, with support for AI SDK and existing OpenAI and Anthropic batch clients. This is useful for offline classification and evaluation pipelines, but provider-side storage means the feature is incompatible with zero-data-retention requirements.",
+      "tags": [
+        "tools",
+        "industry"
+      ]
+    },
+    {
+      "title": "OpenCode 2.6.7 expands persistent mode and adds session exports",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+      "source": "OpenCode",
+      "publishedAt": "2026-12-22",
+      "summary": "The coding agent extends its persistent effort option to more compatible Responses API models. Desktop and web clients can export session transcripts as Markdown or JSON, and the desktop file panel can render local HTML previews, making review and handoff easier.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Mistral previews four Voxtral 3.1 speech models",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "source": "Mistral AI",
+      "publishedAt": "2026-12-21",
+      "summary": "The lineup includes two file-based transcription models, a streaming transcription model with turn-end detection, and a text-to-speech model supporting 39 languages. Developers building voice interfaces can test separate components for transcription and synthesis; the file-based transcription options start at $0.0035 per minute.",
+      "tags": [
+        "models",
+        "tools"
+      ]
+    },
+    {
+      "title": "OpenAI Agents SDK 0.29.0 adds cooperative cancellation and an A2A executor",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-21",
+      "summary": "The Python SDK can optionally expose agent runs through the Agent2Agent protocol, building on the client support in the previous release. Non-streaming runs gain cooperative cancellation, which helps applications implement user-initiated stop controls and manage the lifecycle of long tasks.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    }
+  ]
+}
