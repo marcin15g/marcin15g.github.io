@@ -1006,3 +1006,31 @@ a {
     content: " (" attr(href) ")";
   }
 }
+
+.news-pagination {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  margin-top: 2rem;
+  border-block: 1px solid var(--border);
+  color: var(--muted);
+  font: 0.8rem/1.5 var(--font-mono), monospace;
+}
+
+.news-pagination span {
+  grid-column: 2;
+}
+
+.news-pagination a {
+  padding-block: 0.9rem;
+  color: var(--accent);
+  justify-self: start;
+}
+
+.news-pagination a[rel="next"] {
+  justify-self: end;
+}
+
+.news-pagination a:hover {
+  text-decoration: underline;
+}
