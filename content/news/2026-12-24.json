@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T07:38:09.842Z",
+  "overview": "Today's engineering news centers on more responsive multimodal agents, better control over coding-agent execution, and production observability for tool-driven workflows. LiteLLM's release candidate also highlights configuration changes worth testing before a gateway upgrade.",
+  "items": [
+    {
+      "title": "MiniCPM-o 5.5 introduces a full-duplex multimodal agent API",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "source": "OpenBMB",
+      "publishedAt": "2026-12-23",
+      "summary": "OpenBMB announced API access to a 35B-parameter mixture-of-experts model with 3B active parameters that can process live audio and video while speaking and making tool calls. The architecture is designed to avoid interrupting conversation for every tool invocation, a useful direction for interactive assistants; the announcement is for API access, not a confirmed release of 5.5 model weights.",
+      "tags": [
+        "models",
+        "agents",
+        "tools"
+      ]
+    },
+    {
+      "title": "Codex CLI 0.180.0 expands non-interactive reasoning controls",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "source": "OpenAI Codex",
+      "publishedAt": "2026-12-23",
+      "summary": "Codex adds explicit reasoning-effort options to automated execution and review commands, alongside progress reporting for long-running MCP tasks. This gives CI scripts better control over reasoning cost and visibility into tool operations; the update also improves context compaction before a new turn.",
+      "tags": [
+        "tools",
+        "agents",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Langfuse 4.104 adds MCP gateway guardrails and session evaluations",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.104.0",
+      "source": "Langfuse",
+      "publishedAt": "2026-12-23",
+      "summary": "The release adds MCP-call guardrails to the AI Gateway, model discovery and setup for OpenCode, and the ability to test code-based evaluators against a recorded session. Centralizing tool policies and checking real session traces can help teams catch agent regressions without relying solely on evaluations of isolated model responses.",
+      "tags": [
+        "tools",
+        "agents",
+        "open-source"
+      ]
+    },
+    {
+      "title": "LiteLLM 1.116 release candidate changes cost and routing behavior",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0-rc.1",
+      "source": "LiteLLM",
+      "publishedAt": "2026-12-23",
+      "summary": "The first release candidate introduces beta agent memory search, OTLP proxy metrics, and additional model-provider support. Existing deployments should test the revised custom-cost precedence and model-update semantics before upgrading; the release notes identify several configuration migrations, and this is not yet a stable release.",
+      "tags": [
+        "tools",
+        "open-source",
+        "agents"
+      ]
+    },
+    {
+      "title": "Vercel eve 1.26 improves background steering and session inspection",
+      "url": "https://github.com/vercel/eve/releases/tag/eve@1.26.0",
+      "source": "Vercel eve",
+      "publishedAt": "2026-12-23",
+      "summary": "The agent framework adds read-only inspection of active turns and their pending work, along with steering that can continue eligible operations in the background rather than canceling them. New tool-output budgeting and configurable compaction help developers control context growth in long-running conversational agents.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    }
+  ]
+}
