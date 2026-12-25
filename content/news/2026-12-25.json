@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T08:08:01.627Z",
+  "overview": "A quieter holiday news cycle highlights local inference and reliable agent infrastructure. SenseNova's quantized decision model broadens local deployment options, while Hermes, Pydantic AI, Ollama and OpenClaw focus on extension testing, context integrity, and operational resilience.",
+  "items": [
+    {
+      "title": "SenseNova Decision 4B adds quantized weights for local multimodal decisions",
+      "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B-GGUF",
+      "source": "SenseNova",
+      "publishedAt": "2026-12-24",
+      "summary": "SenseNova released Q8 and Q4 GGUF variants of its 4B decision model, which accepts text, images and video and returns structured predictions rather than free-form answers. This makes local classification, scoring and visual grounding practical to evaluate on smaller machines; memory requirements depend on the input and context size as well as the weights.",
+      "tags": [
+        "models",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Hermes Agent 1.1 introduces a beta Python plugin SDK",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "source": "Nous Research",
+      "publishedAt": "2026-12-23",
+      "summary": "The consolidated 1.1 release includes a Python toolkit for adding tools, providers and integration hooks, with an offline test host for plugins. It also introduces background context compaction and improved reconnection behavior. These changes give developers a more testable extension surface and reduce disruption in long-running agent sessions.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Pydantic AI explains provenance-aware agent harness design",
+      "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "source": "Pydantic",
+      "publishedAt": "2026-12-24",
+      "summary": "A technical article accompanying Harness and Pax 1.0 describes typed message parts with source and authority metadata, explicit authority for capabilities, and state updates represented as changes during a run. It argues that reliable agent infrastructure must preserve where information came from and when it became known, particularly across model APIs and gateway translations. This is a useful design principle for teams building agents with access to external data.",
+      "tags": [
+        "agents",
+        "tools",
+        "safety"
+      ]
+    },
+    {
+      "title": "Ollama 0.40.26 improves local tool calling and streaming",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "source": "Ollama",
+      "publishedAt": "2026-12-24",
+      "summary": "Ollama improves Muse Glimmer tool-call reliability and streaming for long Responses API outputs, and retains more prompt-cache reuse on its MLX runner when a client edits a previous reply. For developers evaluating local coding agents, these fixes target practical latency and API compatibility rather than new model benchmarks.",
+      "tags": [
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "title": "OpenClaw 2026.12.20 improves recovery after interrupted sessions",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
+      "source": "OpenClaw",
+      "publishedAt": "2026-12-24",
+      "summary": "The December 24 patch release improves conversation recovery, attachment delivery, update reliability and memory search. It also adds protections against unintentionally replacing certain configuration lists. These are operational improvements for teams maintaining persistent assistants, where recovering state and preserving existing settings matter as much as model quality.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    }
+  ]
+}
