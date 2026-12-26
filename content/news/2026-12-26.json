@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T07:45:35Z",
+  "overview": "The quieter holiday cycle brings practical updates for agent integration and operations: Dify connects coding assistants to its workflow builder, MCP reference servers address credential handling and file operations, JetBrains gains scheduled Copilot runs, and Vercel expands access to GLM 5.4.",
+  "items": [
+    {
+      "title": "Dify 1.21.1 lets coding agents build and test workflow apps",
+      "url": "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "source": "Dify release notes",
+      "publishedAt": "2026-12-25",
+      "summary": "A beta plugin connects local Claude Code or Codex sessions to a self-hosted Dify workspace, where developers can generate and test workflows before approving publication. MCP client authorizations can now be scoped by workspace and read/write access. Teams upgrading a rolling deployment should check checkpoint compatibility and the documented worker upgrade order.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "title": "MCP reference servers 2.10.0 improve credential handling and filesystem reliability",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0",
+      "source": "MCP reference servers release notes",
+      "publishedAt": "2026-12-25",
+      "summary": "The release updates the Python Git server to redact credentials from error output as well as ordinary remote listings. The filesystem package also introduces a compact directory-tree format and limits whole-file text reads to 4 MiB. Agent teams should review the Git server update and test file-reading behavior against their existing integrations.",
+      "tags": [
+        "tools",
+        "open-source",
+        "safety"
+      ]
+    },
+    {
+      "title": "GitHub Copilot for JetBrains adds cron scheduling in preview",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-24",
+      "summary": "The JetBrains plugin can schedule recurring agent work on a cron expression and cancel active runs. It also brings MCP input requests into the conversation and allows unfinished inline edits to continue in the main chat. These changes make recurring repository maintenance and interactive tool workflows easier to manage without leaving an IDE.",
+      "tags": [
+        "agents",
+        "tools"
+      ]
+    },
+    {
+      "title": "Vercel adds GLM 5.4 to its Token Pass plans",
+      "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+      "source": "Vercel Changelog",
+      "publishedAt": "2026-12-24",
+      "summary": "Vercel now offers Z.ai's flagship coding model through both Token Pass tiers, with image input, a million-token context, structured output, and tool support. The entry subscription paces its monthly allowance across five-hour windows, while Plus removes that pacing cap. Developers comparing coding-agent backends can assess the included token budgets against their actual workloads rather than relying on headline context length.",
+      "tags": [
+        "models",
+        "tools",
+        "industry"
+      ]
+    }
+  ]
+}
