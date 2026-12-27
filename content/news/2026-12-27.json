@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T07:44:22Z",
+  "overview": "Open-weight model serving and the tooling around coding agents are the focus of this holiday weekend digest. Ant Group announces Ling-3.3-flash, vLLM adds broader accelerator and API support, and two agent projects publish previews of improvements to terminal clients and long-lived workflows.",
+  "items": [
+    {
+      "title": "Ant Group officially releases Ling-3.3-flash under the MIT license",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "source": "inclusionAI on Hugging Face",
+      "publishedAt": "2026-12-26",
+      "summary": "The newly announced multimodal mixture-of-experts model has 560 billion parameters, activating 25 billion per token, and can process text, images and video across a million-token context. Its publisher reports an increase from 64.4 to 78.7 on AutomationBench-AA compared with the previous version. The weights and deployment examples make it an option for teams evaluating self-hosted agents, though its total size means substantial serving hardware is still required.",
+      "tags": [
+        "models",
+        "open-source",
+        "agents"
+      ]
+    },
+    {
+      "title": "vLLM 0.36.0 expands model support and serving APIs",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "source": "vLLM release notes",
+      "publishedAt": "2026-12-25",
+      "summary": "The inference engine adds Qwen4 MoE support across NVIDIA, AMD and Intel accelerator backends alongside new speech and vision models. The release includes compressed KV-cache improvements and expands the Rust frontend's Anthropic Messages and OpenAI Responses compatibility. Teams maintaining model gateways should benchmark their existing workloads and confirm endpoint behavior before upgrading.",
+      "tags": [
+        "tools",
+        "open-source",
+        "hardware"
+      ]
+    },
+    {
+      "title": "OpenCode's Rust terminal client advances to preview 10",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
+      "source": "OpenCode release notes",
+      "publishedAt": "2026-12-26",
+      "summary": "The experimental native terminal client bundles the existing OpenCode 2.6.7 server, sharing sessions and settings with the regular client. The update improves global plugin path handling, preserves API output when piped into other commands, and fixes forwarding of final agent events over ACP. It is still a preview with incomplete interactive platform testing, so existing users can evaluate it alongside their established setup.",
+      "tags": [
+        "tools",
+        "agents",
+        "open-source"
+      ]
+    },
+    {
+      "title": "OpenClaw holiday beta adds project-scoped workers and idle workspace resumption",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1",
+      "source": "OpenClaw release notes",
+      "publishedAt": "2026-12-25",
+      "summary": "The beta can bring back an expired idle workspace when a conversation or automation resumes, and plugin or skill installation now presents a review card. Worker session creation also moves from a working-directory argument to a project identifier, a breaking API change for custom coordinators. These changes are relevant to teams running persistent assistants, but the release is not a stable production upgrade.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    }
+  ]
+}
