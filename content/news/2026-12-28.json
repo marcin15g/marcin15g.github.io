@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T08:07:37Z",
+  "overview": "The holiday lull continues, but several agent runtimes and speech tools have shipped practical improvements. Today's highlights center on workspace isolation and inspectable changes, human approval and recovery, context management, and local audio processing.",
+  "items": [
+    {
+      "title": "Qwen Code 0.33.1 expands managed workspaces and Codex interoperability",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "source": "Qwen Code release notes",
+      "publishedAt": "2026-12-28",
+      "summary": "Qwen Code's latest release can stream a local Codex session through its web interface, run multiple separate workspaces on a shared local worker pool, and inspect managed Git diffs without editing them. Hosted sessions gain planning support, and users can review pending approvals in the session list. These changes are useful for teams experimenting with several coding runtimes while retaining visibility into their modifications.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Hermes Agent 1.1.2 adds a trial for turning completed tasks into schedules",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "source": "Nous Research release notes",
+      "publishedAt": "2026-12-28",
+      "summary": "The stable patch tests suggesting recurring execution after a suitable task is completed; only half of new installs that opt into usage metrics see the offer, and nothing is scheduled without permission. Other changes include desktop file revision recovery, reviewing proposed memory updates and showing diffs in approval requests for protected file edits. The release illustrates how persistent assistants can integrate automation with explicit review and recovery.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source",
+        "safety"
+      ]
+    },
+    {
+      "title": "SenseVoice adds separate stereo-channel transcription and caption editing",
+      "url": "https://github.com/QwenAudio/SenseVoice/releases/tag/v2026.12.27",
+      "source": "SenseVoice release notes",
+      "publishedAt": "2026-12-27",
+      "summary": "The local speech toolkit's December 27 source release lets browser users transcribe recordings with one speaker on each stereo channel and revise captions before SRT or WebVTT export. It also improves batched ONNX processing and avoids losing an existing transcript when a long recording fails. This gives developers a useful building block for private transcription and caption correction without uploading recordings to a hosted speech API.",
+      "tags": [
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "title": "OpenClaude 0.40.0 improves context compaction and approval boundaries",
+      "url": "https://github.com/Twigpine/openclaude/releases/tag/v0.40.0",
+      "source": "OpenClaude release notes",
+      "publishedAt": "2026-12-28",
+      "summary": "The third-party coding CLI introduces provider-specific models for summarizing long contexts and adds prompt caching for Claude models reached through OpenRouter. The update also improves memory filtering and makes an approved sed change apply only to the file the user previewed. For developers evaluating alternative agent interfaces, these are practical improvements to session cost management and the predictability of file approvals.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source",
+        "safety"
+      ]
+    }
+  ]
+}
