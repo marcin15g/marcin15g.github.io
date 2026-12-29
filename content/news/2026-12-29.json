@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T08:15:41Z",
+  "overview": "Today's updates focus on making agent development more portable and easier to operate: Codex Cloud now previews iOS apps, AWS documents its managed OpenAI agent harness, and several frameworks improve orchestration, performance and approval handling. A compact document recognition model also becomes available for self-hosted parsing.",
+  "items": [
+    {
+      "title": "Codex Cloud introduces interactive previews for iPhone and iPad apps",
+      "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+      "source": "OpenAI Developer Community",
+      "publishedAt": "2026-12-28",
+      "summary": "OpenAI announced that eligible Plus, Pro and Business users can build iOS app prototypes in Codex Cloud and interact with a browser-based preview from desktop or mobile. Iterating on the preview does not require setting up Xcode, but the updated Codex Cloud help documentation clarifies that building, signing and installing a native app still requires a Mac with Xcode. This lowers the barrier to testing interface ideas before committing to a native build workflow.",
+      "tags": [
+        "agents",
+        "tools"
+      ]
+    },
+    {
+      "title": "AWS details its managed OpenAI agent harness for Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS Machine Learning Blog",
+      "publishedAt": "2026-12-28",
+      "summary": "A new AWS implementation guide explains how the Bedrock Managed Agents for OpenAI preview runs the Codex loop and maintains session history on Bedrock while commands execute on customer-controlled compute. It covers session recovery, context compaction, optional parallel subagents, and AWS IAM authentication with CloudTrail auditing. Teams evaluating long-running agent workloads can compare this architecture with building their own orchestration and session persistence; the service remains in preview.",
+      "tags": [
+        "agents",
+        "tools",
+        "industry"
+      ]
+    },
+    {
+      "title": "Ant Digital publishes DT-OCR-1.0 weights and document parsing code",
+      "url": "https://github.com/ant-research/DT-OCR",
+      "source": "Ant Digital Technologies",
+      "publishedAt": "2026-12-28",
+      "summary": "The 0.8-billion-parameter Qwen3.5-derived recognition model is now accompanied by downloadable weights and an Apache-2.0 code repository. Its two-stage pipeline separates page layout detection from reading individual regions, exporting text, LaTeX formulas and HTML tables into Markdown. The project includes a CLI, SDK and HTTP interface, giving document ingestion developers a smaller self-hosted alternative to general-purpose vision models.",
+      "tags": [
+        "models",
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Pydantic AI 2.85 adds on-demand MCP skills and subagent approvals",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+      "source": "Pydantic AI release notes",
+      "publishedAt": "2026-12-28",
+      "summary": "The Python framework can defer loading skills supplied by MCP servers, search previous runs through Logfire traces, and use GPT-6.3 Astra through BedrockConverseModel. Its Pax coding harness now requires human approval before launching repository-defined subagents from untrusted folders. This release offers practical controls for keeping agent context smaller and treating repository-level capabilities as a trust boundary.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source",
+        "safety"
+      ]
+    },
+    {
+      "title": "AutoGPT 0.12.27 expands organizational routines and editor integration",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.27",
+      "source": "AutoGPT release notes",
+      "publishedAt": "2026-12-28",
+      "summary": "Organizations with approvals enabled can schedule read-and-research routines for team agents, restrict which connections they use and surface pending interventions to managers; the routines cannot send or modify external records. AutoGPT Classic also replaces its old serve command with an Agent Client Protocol interface for clients such as Zed, and switches dependency management from Poetry to uv. These changes are particularly relevant to teams that need auditable scheduled work and interchangeable agent clients.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Vercel eve 1.30 reduces agent runtime overhead",
+      "url": "https://github.com/vercel/eve/releases/tag/eve@1.30.0",
+      "source": "Vercel eve release notes",
+      "publishedAt": "2026-12-28",
+      "summary": "The TypeScript agent framework makes experimental context snapshots lazy and asynchronous, runs several turn preparation operations concurrently, and reduces collection copying when dynamic tools are updated. The release also parallelizes portions of tool discovery and inbound attachment preparation. Developers with tool-heavy workflows should measure end-to-end turn latency after upgrading, and review integrations using the experimental context APIs.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    }
+  ]
+}
