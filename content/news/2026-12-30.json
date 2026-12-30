@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T07:53:55.850Z",
+  "overview": "The latest releases emphasize local multimodal inference and more controllable agent execution. Downloadable MiniCPM-o weights and TinyASR's license change broaden deployment options, while OpenCode, Agensh and MS-Agent address coordination, permissions and oversight in longer workflows.",
+  "items": [
+    {
+      "title": "MiniCPM-o 5.5 publishes downloadable weights and deployment guides",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "source": "OpenBMB / Hugging Face",
+      "publishedAt": "2026-12-29",
+      "summary": "Following its December 23 API launch, OpenBMB released Apache 2.0 weights and code for its 35B-parameter mixture-of-experts multimodal model, including quantized variants. The release gives developers a self-hosted option for real-time voice and video applications that can continue interacting while tools run; local latency and memory requirements still need testing on target hardware.",
+      "tags": [
+        "models",
+        "open-source",
+        "agents"
+      ]
+    },
+    {
+      "title": "TinyASR moves its speech recognition stack to Apache 2.0",
+      "url": "https://github.com/dkaraush/tinyasr/commit/ded454fb883c967cbb970a866170ada4b7f85fc9",
+      "source": "TinyASR / GitHub",
+      "publishedAt": "2026-12-29",
+      "summary": "The project changed the license of its speech recognition library and model files from GPL to Apache 2.0. With compressed language packs of roughly 30–38 MiB and Rust, C and WebAssembly interfaces, TinyASR is a practical candidate for offline dictation and transcription embedded in desktop, mobile or browser applications.",
+      "tags": [
+        "open-source",
+        "models",
+        "tools"
+      ]
+    },
+    {
+      "title": "OpenCode 2.7.0 changes its scripting permissions and background execution",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+      "source": "OpenCode / GitHub",
+      "publishedAt": "2026-12-29",
+      "summary": "OpenCode now lets Code Mode scripts access permitted internal API routes, and moves web retrieval into the scripting interface. Background work is included in subagent completion and compaction checkpoints. Teams upgrading custom agent configurations should review the new API permission and retired experimental switches before relying on existing restrictions.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source",
+        "safety"
+      ]
+    },
+    {
+      "title": "Microsoft Agensh 1.6 brings distributed agent teams to coding assistants",
+      "url": "https://github.com/microsoft/Agensh/releases/tag/v1.6",
+      "source": "Microsoft Research / GitHub",
+      "publishedAt": "2026-12-29",
+      "summary": "Agensh extends its earlier coding-focused experiments into a general-purpose team orchestration skill for Codex, Claude Code and Copilot. It coordinates workers through a persistent Git-based workspace, exposes their progress and token usage, and lets the operator steer the team during execution. This offers an experimental alternative to sequential agent workflows, where evaluating integration quality and total inference cost is important.",
+      "tags": [
+        "agents",
+        "research",
+        "open-source"
+      ]
+    },
+    {
+      "title": "MS-Agent 1.7.1 improves queued tasks and approval handling",
+      "url": "https://github.com/modelscope/ms-agent/releases/tag/v1.7.1",
+      "source": "ModelScope / GitHub",
+      "publishedAt": "2026-12-29",
+      "summary": "The release adds reorderable task queues, clearer indicators for sessions awaiting decisions, and per-model reasoning preferences. It also removes URL query strings from access logs and defines fallback handling for automatic approval assessment when the approval model cannot reach a decision. These changes are relevant to teams building long-running agent interfaces with explicit human oversight.",
+      "tags": [
+        "agents",
+        "tools",
+        "safety",
+        "open-source"
+      ]
+    }
+  ]
+}
