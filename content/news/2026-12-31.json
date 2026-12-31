@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T08:11:59.612Z",
+  "overview": "Year-end releases focus on practical multimodal APIs, inference efficiency and better control of concurrent coding agents. Ant Group publishes an experimental decoding architecture, Alibaba expands hosted speech and image services, and both Qwen Code and Kimi Code improve longer-running agent workflows.",
+  "items": [
+    {
+      "title": "Ant Group releases LLaDA3.0-Air-Preview with self-speculative decoding",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "source": "inclusionAI / Hugging Face",
+      "publishedAt": "2026-12-30",
+      "summary": "The MIT-licensed vision-language preview combines parallel block-diffusion token drafting with autoregressive verification inside one model, avoiding a separate draft network. Its authors report 3.27 times faster general task completion and 2.44 times faster agent model steps versus autoregressive decoding on the same weights. The distinction between model-step latency and total tool-driven task latency matters when evaluating serving costs.",
+      "tags": [
+        "models",
+        "research",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Alibaba introduces Qwen-Audio-4 speech APIs",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "source": "Alibaba Cloud Model Studio",
+      "publishedAt": "2026-12-30",
+      "summary": "Model Studio lists new Live, ASR, streaming ASR and TTS services. Live coordinates conversational speech with background reasoning and tool execution, while the recognition services can identify speakers and produce timestamps. This expands options for voice interfaces, meeting transcription and customer-service integrations; regional deployments differ, so teams should confirm endpoint availability.",
+      "tags": [
+        "models",
+        "tools",
+        "agents"
+      ]
+    },
+    {
+      "title": "Qwen-Image-3.5 adds iterative image editing and native transparency",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "source": "Qwen",
+      "publishedAt": "2026-12-30",
+      "summary": "Alibaba's new hosted image model handles generation and editing with up to ten reference images per request. It also produces RGBA images directly and is designed to preserve unchanged regions through repeated edits. For application developers, that can simplify asset-generation pipelines for interface graphics, product imagery and sprites without a separate background-removal step.",
+      "tags": [
+        "models",
+        "tools"
+      ]
+    },
+    {
+      "title": "Qwen Code 0.35.0 introduces experimental multi-session Swarm orchestration",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+      "source": "Qwen Code / GitHub",
+      "publishedAt": "2026-12-30",
+      "summary": "The release adds daemon-managed coordination of multiple sessions with an opt-in Swarm panel, along with controls for inspecting and reclaiming idle runtimes. It also introduces auditable installation and rollback of agent-generated skill drafts. These features help teams experiment with parallel coding tasks while retaining visibility into resource use and configuration changes.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Kimi Code CLI 2.12.0 improves editor recovery and session handoffs",
+      "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/@moonshot-ai%2Fkimi-code@2.12.0",
+      "source": "MoonshotAI / GitHub",
+      "publishedAt": "2026-12-30",
+      "summary": "Kimi's Agent Client Protocol integration can now undo a rejected message so an editor session can continue, and approval prompts expose the proposed tool arguments or file contents. Cooperative session handoffs replace forced lock takeover, with confirmation before terminating another instance's background work. For teams using multiple editor or terminal sessions, the changes make interruption and approval behavior more predictable.",
+      "tags": [
+        "agents",
+        "tools",
+        "safety"
+      ]
+    }
+  ]
+}
