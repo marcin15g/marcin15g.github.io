@@ -1,0 +1,54 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T08:22:30Z",
+  "overview": "A quieter New Year edition focuses on practical changes to AI developer infrastructure: Gemini's introductory API tariff has ended, while open-source tools expand model distribution and make agent configuration and streaming more reliable.",
+  "items": [
+    {
+      "title": "Gemini 3.8 Flash's introductory API pricing ends",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
+      "source": "Google",
+      "publishedAt": "2026-09-02",
+      "summary": "The previously announced January 1 price transition takes effect today: standard paid Gemini 3.8 Flash requests now cost $1.50 per million input tokens and $7.50 per million output tokens, twice the introductory rates. Recalculate model-routing budgets for recurring agent workloads; the output charge includes reasoning tokens.",
+      "tags": [
+        "models",
+        "industry"
+      ]
+    },
+    {
+      "title": "llmman adds NVIDIA NGC as a model source",
+      "url": "https://github.com/llmmanorg/llmman/releases/tag/v0.1.1043",
+      "source": "llmman releases",
+      "publishedAt": "2027-01-01",
+      "summary": "The local model runner can retrieve and serve models from NVIDIA's NGC catalogue, checking the listed file hashes and supporting authenticated access to gated models. This release also pins vLLM container versions, which helps make local inference setups more reproducible across machines.",
+      "tags": [
+        "tools",
+        "open-source",
+        "models"
+      ]
+    },
+    {
+      "title": "LangGraph4j improves streaming and concurrent agent graph execution",
+      "url": "https://github.com/langgraph4j/langgraph4j/releases/tag/v1.9.17",
+      "source": "LangGraph4j releases",
+      "publishedAt": "2026-12-30",
+      "summary": "Version 1.9.17 introduces a dedicated output type to distinguish incremental results inside a compiled subgraph from its completed output. It also fixes shared transient state across simultaneous executions and interruption handling for self-looping nodes, useful when exposing Java-based workflows through streaming APIs.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "title": "HarnessRouter expands MCP-based agent configuration management",
+      "url": "https://github.com/HarnessRouter/harnessrouter/releases/tag/v0.47.20",
+      "source": "HarnessRouter releases",
+      "publishedAt": "2026-12-30",
+      "summary": "Version 0.47.19 introduced management of harness configurations through its MCP endpoint using the same access permissions as REST, and 0.47.20 corrects the update behavior so omitted settings are preserved. For teams integrating multiple coding assistants behind a shared gateway, configuration changes are now easier to automate without unintentionally resetting unrelated fields.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    }
+  ]
+}
