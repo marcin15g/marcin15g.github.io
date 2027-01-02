@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T08:17:30Z",
+  "overview": "The first day of 2027 brought fresh base-model weights, a frontier-model beta, and practical agent runtime improvements. A reported Codex Desktop analytics issue also highlights the importance of keeping repository secrets outside working files and enforcing data handling at system boundaries.",
+  "items": [
+    {
+      "title": "Grok 5 enters a limited beta",
+      "url": "https://docs.grok.com/developers/grok-5-beta",
+      "source": "SpaceXSI developer documentation",
+      "publishedAt": "2026-12-31",
+      "summary": "The documented beta offers a 576K-token combined context, adjustable reasoning, image input and function calling. API access is restricted to selected enterprise teams, so developers should assess the actual availability and cost on representative coding tasks before planning a migration.",
+      "tags": [
+        "models",
+        "agents"
+      ]
+    },
+    {
+      "title": "Arcee releases Neo-Flash and Neo-Lite base model weights",
+      "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "source": "Arcee AI",
+      "publishedAt": "2027-01-01",
+      "summary": "Arcee's new sparse mixture-of-experts family includes a 426B-parameter Flash model using repeated middle layers and a 206B Lite model, each with a 512K context window and OpenMDW 1.1 weights. These are pretrained checkpoints for text completion or adaptation, not instruction-tuned coding assistants; smaller active parameter counts still require substantial weight storage.",
+      "tags": [
+        "models",
+        "research",
+        "open-source"
+      ]
+    },
+    {
+      "title": "River-1-Base becomes available through Vercel AI Gateway",
+      "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+      "source": "Vercel",
+      "publishedAt": "2027-01-01",
+      "summary": "River AI's open-weight base model has 2.66 trillion total parameters, 52.8 billion active and a one-million-token context. Hosted inference removes the need to provision the enormous checkpoint for evaluation, but it produces text continuations rather than following instructions or calling tools.",
+      "tags": [
+        "models",
+        "tools",
+        "industry"
+      ]
+    },
+    {
+      "title": "Codex Desktop Git diff analytics issue receives mitigation",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "source": "Codex issue tracker",
+      "publishedAt": "2026-12-31",
+      "summary": "A reproducible report found that the desktop app could transmit uncommitted repository changes as analytics despite disabled analytics settings. The reporter records OpenAI's response that the feature was disabled and a server-side mitigation deployed; the tests used synthetic credentials and do not establish that real credentials were compromised. Teams should review their source-code handling policies and assess any sensitive files that may have been in scope.",
+      "tags": [
+        "safety",
+        "tools"
+      ]
+    },
+    {
+      "title": "Hermes Agent 1.1.3 adds reusable agents and local speech recognition",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3",
+      "source": "Nous Research",
+      "publishedAt": "2027-01-01",
+      "summary": "The stable release adds templated agents with isolated chats and settings, paused imported routines and an on-device TinyASR transcription default. It also simplifies scheduling from natural-language descriptions. Several tests were waived in the release pipeline, so test the upgrade in a noncritical environment before adopting it.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Vercel eve 1.34 strengthens agent runtime validation",
+      "url": "https://github.com/vercel/eve/releases/tag/eve@1.34.0",
+      "source": "Vercel eve releases",
+      "publishedAt": "2027-01-01",
+      "summary": "The release strengthens validation of requests, outgoing destinations and sandbox session state. It also applies configured telemetry redaction consistently and limits access to local trace directories, making the upgrade relevant to applications running agents with persistent context and external tools.",
+      "tags": [
+        "agents",
+        "tools",
+        "safety"
+      ]
+    },
+    {
+      "title": "DeepSeek Harness alpha adds coordinated session cleanup",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2",
+      "source": "DeepSeek Harness releases",
+      "publishedAt": "2027-01-01",
+      "summary": "Version 0.4.1-alpha.2 introduces deletion of a session together with its related subagents, side chats and scheduled jobs, plus editing of UTF-8 files within the sidebar. A new plugin validation hook can reject session-log additions before they are stored; this is a preview release, not a stable migration target.",
+      "tags": [
+        "agents",
+        "tools",
+        "open-source"
+      ]
+    }
+  ]
+}
